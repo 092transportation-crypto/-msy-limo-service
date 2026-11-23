@@ -95,13 +95,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -256,13 +256,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -417,13 +417,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -578,13 +578,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -739,13 +739,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -900,13 +900,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1061,13 +1061,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1222,13 +1222,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1383,13 +1383,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1544,13 +1544,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1705,13 +1705,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -1866,13 +1866,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2027,13 +2027,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2188,13 +2188,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2349,13 +2349,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2510,13 +2510,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2671,13 +2671,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2832,13 +2832,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -2993,13 +2993,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3154,13 +3154,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3315,13 +3315,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3476,13 +3476,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3637,13 +3637,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3798,13 +3798,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -3959,13 +3959,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4127,13 +4127,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4288,13 +4288,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4456,13 +4456,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4617,13 +4617,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4763,7 +4763,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the BWI–Washington DC corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -4789,13 +4789,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4824,7 +4824,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -4931,7 +4931,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the BWI–Annapolis corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13."
         ]
       },
       {
@@ -4964,13 +4964,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -4999,7 +4999,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -5106,7 +5106,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the BWI–Ocean City corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13."
         ]
       }
     ],
@@ -5132,13 +5132,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5167,7 +5167,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -5274,7 +5274,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the BWI–Rockville corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13. In Rockville, our chauffeurs know King Farm, Twinbrook and Fallsgrove as well as they know the highway."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13. In Rockville, our chauffeurs know King Farm, Twinbrook and Fallsgrove as well as they know the highway."
         ]
       }
     ],
@@ -5300,13 +5300,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5335,7 +5335,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -5446,7 +5446,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the BWI–Bethesda corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13. In Bethesda, our chauffeurs know Downtown Bethesda, Bethesda Row and the Woodmont Triangle as well as they know the highway."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13. In Bethesda, our chauffeurs know Downtown Bethesda, Bethesda Row and the Woodmont Triangle as well as they know the highway."
         ]
       }
     ],
@@ -5472,13 +5472,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5507,7 +5507,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -5618,7 +5618,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the BWI–Frederick corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13. In Frederick, our chauffeurs know Downtown Frederick's historic district, Baker Park and Ballenger Creek as well as they know the highway."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13. In Frederick, our chauffeurs know Downtown Frederick's historic district, Baker Park and Ballenger Creek as well as they know the highway."
         ]
       },
       {
@@ -5651,13 +5651,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5686,7 +5686,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -5793,7 +5793,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the DCA–Bethesda corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13. In Bethesda, our chauffeurs know Downtown Bethesda, Bethesda Row and the Woodmont Triangle as well as they know the highway."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13. In Bethesda, our chauffeurs know Downtown Bethesda, Bethesda Row and the Woodmont Triangle as well as they know the highway."
         ]
       },
       {
@@ -5826,13 +5826,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -5861,7 +5861,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -5968,7 +5968,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the DCA–Rockville corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13. In Rockville, our chauffeurs know King Farm, Twinbrook and Fallsgrove as well as they know the highway."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13. In Rockville, our chauffeurs know King Farm, Twinbrook and Fallsgrove as well as they know the highway."
         ]
       },
       {
@@ -6001,13 +6001,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6036,7 +6036,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -6143,7 +6143,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the IAD–Rockville corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13. In Rockville, our chauffeurs know King Farm, Twinbrook and Fallsgrove as well as they know the highway."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13. In Rockville, our chauffeurs know King Farm, Twinbrook and Fallsgrove as well as they know the highway."
         ]
       },
       {
@@ -6176,13 +6176,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6211,7 +6211,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -6318,7 +6318,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the IAD–Bethesda corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13. In Bethesda, our chauffeurs know Downtown Bethesda, Bethesda Row and the Woodmont Triangle as well as they know the highway."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13. In Bethesda, our chauffeurs know Downtown Bethesda, Bethesda Row and the Woodmont Triangle as well as they know the highway."
         ]
       }
     ],
@@ -6344,13 +6344,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6379,7 +6379,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -6486,7 +6486,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the Baltimore–Washington DC corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13."
         ]
       },
       {
@@ -6519,13 +6519,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6554,7 +6554,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -6661,7 +6661,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the Baltimore–Annapolis corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13."
         ]
       },
       {
@@ -6694,13 +6694,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6729,7 +6729,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -6836,7 +6836,7 @@ export const MARYLAND_PAGES = [
         "h2": "Why Book a Private Car Instead of Rideshare?",
         "paragraphs": [
           "On the Baltimore–Bethesda corridor, rideshare pricing surges when demand is highest and long trips get declined. A reserved chauffeur costs a known amount, arrives early and is committed to your trip. Every vehicle is detailed daily and driven by a trained, background-checked chauffeur.",
-          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator or Chevrolet Suburban for six with luggage, or a Mercedes Sprinter van for groups of up to 13. In Bethesda, our chauffeurs know Downtown Bethesda, Bethesda Row and the Woodmont Triangle as well as they know the highway."
+          "Choose a Mercedes-Benz E-Class or BMW 7 Series for one or two travelers, a Lincoln Navigator for six or a Chevrolet Suburban for five, with luggage, or a Mercedes Sprinter van for groups of up to 13. In Bethesda, our chauffeurs know Downtown Bethesda, Bethesda Row and the Woodmont Triangle as well as they know the highway."
         ]
       },
       {
@@ -6869,13 +6869,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -6904,7 +6904,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Can you handle groups on this route?",
-        "a": "Yes. Navigator and Suburban SUVs seat six and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
+        "a": "Yes. Navigator SUVs seat six, Suburbans seat five and Mercedes Sprinter vans seat up to 13; we coordinate multiple vehicles for larger groups."
       }
     ],
     "related": [
@@ -7017,7 +7017,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Vehicles for the occasion",
         "paragraphs": [
-          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator and Chevrolet Suburban SUVs for six with luggage; Mercedes Sprinter vans for 14; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
+          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator SUVs for six and Chevrolet Suburbans for five, with luggage; Mercedes Sprinter vans for 13; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
           "Most wedding parties mix vehicle classes: a sedan for the couple, an SUV or Sprinter for the bridal party, and a guest shuttle loop for hotel blocks. We help you decide that mix on the planning call rather than defaulting to whatever's easiest for us to schedule."
         ]
       },
@@ -7051,13 +7051,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7198,7 +7198,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Vehicles for the occasion",
         "paragraphs": [
-          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator and Chevrolet Suburban SUVs for six with luggage; Mercedes Sprinter vans for 14; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
+          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator SUVs for six and Chevrolet Suburbans for five, with luggage; Mercedes Sprinter vans for 13; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
           "Delegations and conference groups typically mix sedans for principals with a Sprinter van for staff and materials, all tracked under one program rather than separate bookings."
         ]
       },
@@ -7232,13 +7232,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7379,7 +7379,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Vehicles for the occasion",
         "paragraphs": [
-          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator and Chevrolet Suburban SUVs for six with luggage; Mercedes Sprinter vans for 14; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
+          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator SUVs for six and Chevrolet Suburbans for five, with luggage; Mercedes Sprinter vans for 13; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
           "Groups of friends splitting one vehicle most often choose a stretch limousine or Sprinter van rather than several separate sedans, which keeps the group together for photos and the full night rather than arriving in pieces."
         ]
       },
@@ -7413,13 +7413,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7560,7 +7560,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Vehicles for the occasion",
         "paragraphs": [
-          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator and Chevrolet Suburban SUVs for six with luggage; Mercedes Sprinter vans for 14; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
+          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator SUVs for six and Chevrolet Suburbans for five, with luggage; Mercedes Sprinter vans for 13; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
           "Groups heading to an arena show most often book a Sprinter van so everyone arrives and leaves together, rather than splitting into separate rideshare trips that scatter in the post-show crowd."
         ]
       },
@@ -7594,13 +7594,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7741,7 +7741,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Vehicles for the occasion",
         "paragraphs": [
-          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator and Chevrolet Suburban SUVs for six with luggage; Mercedes Sprinter vans for 14; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
+          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator SUVs for six and Chevrolet Suburbans for five, with luggage; Mercedes Sprinter vans for 13; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
           "An SUV or Sprinter van is the practical choice for a tasting group, since there's always room for a case or two of wine purchased along the way without crowding the back seat."
         ]
       },
@@ -7775,13 +7775,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -7922,7 +7922,7 @@ export const MARYLAND_PAGES = [
       {
         "h2": "Vehicles for the occasion",
         "paragraphs": [
-          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator and Chevrolet Suburban SUVs for six with luggage; Mercedes Sprinter vans for 14; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
+          "Mercedes-Benz E-Class and BMW 7 Series sedans for couples and executives; Lincoln Navigator SUVs for six and Chevrolet Suburbans for five, with luggage; Mercedes Sprinter vans for 13; stretch limousines for celebrations. Multiple vehicles coordinate under one reservation.",
           "Business travelers heading to a PHL red-eye most often choose a sedan for a quiet, direct run, while families and student move-in trips lean toward an SUV or Sprinter van for the extra luggage room."
         ]
       },
@@ -7956,13 +7956,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8113,13 +8113,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8131,20 +8131,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at Merriweather Post Pavilion?",
-        "a": "We drop at the designated passenger drop-off on Little Patuxent Parkway near the Merriweather District, a short walk to the main gate, and stage nearby for a pre-arranged pickup point away from the garage exits."
-      },
-      {
         "q": "How much does Merriweather transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is Merriweather busiest?",
-        "a": "Concert season runs roughly May through October, with the biggest shows on Friday and Saturday nights; check the venue calendar for gates, which usually open 60–90 minutes before showtime."
-      },
-      {
         "q": "Can you carry a group to Merriweather Post Pavilion?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Merriweather Post Pavilion?",
@@ -8300,13 +8292,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8318,20 +8310,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at CFG Bank Arena?",
-        "a": "Drop-off is on Hopkins Place or Baltimore Street at the arena's front doors; for pickup we set a meeting point a block away on Lombard or Pratt Street, outside the police cordon, so the car is moving as soon as you are in it."
-      },
-      {
         "q": "How much does CFG Bank Arena transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is CFG Bank Arena busiest?",
-        "a": "Year-round concerts, comedy and family shows, heaviest on weekends; doors typically open an hour before showtime, and the Hopkins Place curb is busiest from 30 minutes before doors until the opener."
-      },
-      {
         "q": "Can you carry a group to CFG Bank Arena?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at CFG Bank Arena?",
@@ -8487,13 +8471,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8505,20 +8489,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at Capital One Arena?",
-        "a": "Drop-off is on F Street or 7th Street NW at the arena entrances; for pickup we meet on H Street or 9th Street a block from the crowd, or at a Penn Quarter restaurant if you would rather let the traffic clear over dinner."
-      },
-      {
         "q": "How much does Capital One Arena transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is Capital One Arena busiest?",
-        "a": "Capitals and Wizards home games run October through April, with concerts and college basketball filling the rest of the calendar; doors open 60–90 minutes before puck drop or tipoff."
-      },
-      {
         "q": "Can you carry a group to Capital One Arena?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Capital One Arena?",
@@ -8674,13 +8650,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8692,20 +8668,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at M&T Bank Stadium?",
-        "a": "We drop on Russell Street or Ostend Street at the gate nearest your section; for pickup we set a meeting point on Hamburg Street or at the Horseshoe Casino, away from the Lot H rideshare scrum, and time the return around the post-game surge."
-      },
-      {
         "q": "How much does M&T Bank Stadium transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is M&T Bank Stadium busiest?",
-        "a": "Ravens home games run September through January, most on Sundays at 1 p.m. with prime-time exceptions, plus the annual Navy game and summer concerts and soccer friendlies; stadium lots open four hours before kickoff for tailgating."
-      },
-      {
         "q": "Can you carry a group to M&T Bank Stadium?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at M&T Bank Stadium?",
@@ -8861,13 +8829,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -8879,20 +8847,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at Pimlico Race Course?",
-        "a": "We drop at the clubhouse entrance on Hayward Avenue or the Preakness gate on Park Heights, and pick up at a pre-set corner on Northern Parkway or Belvedere so you are not standing in the post-race exodus."
-      },
-      {
         "q": "How much does Pimlico transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is Pimlico busiest?",
-        "a": "Pimlico is being rebuilt: the 2026 Preakness ran at Laurel Park while construction continues, and the Preakness is scheduled to return to the new Pimlico in May 2027 with a spring meet built around it. Check the Maryland Jockey Club calendar for the current racing schedule and gate times."
-      },
-      {
         "q": "Can you carry a group to Pimlico Race Course?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Pimlico Race Course?",
@@ -9048,13 +9008,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -9066,20 +9026,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at the Maryland State Fair?",
-        "a": "We drop at the Timonium Road gate or the York Road main gate and set a pickup at the Timonium light-rail station side or a Padonia Road corner, away from the gridlock at the main lots."
-      },
-      {
         "q": "How much does the State Fair transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is the State Fair busiest?",
-        "a": "The fair runs over three long weekends from late August through Labor Day weekend, Thursday through Sunday, with concerts, the Thoroughbred meet and the midway open into the evening; the busiest hours are Saturday afternoons and concert nights."
-      },
-      {
         "q": "Can you carry a group to the Maryland State Fair?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the Maryland State Fair?",
@@ -9235,13 +9187,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -9253,20 +9205,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at Oriole Park at Camden Yards?",
-        "a": "Drop-off is on Camden Street at the Eutaw Street gate or on Conway Street at the home plate entrance; for pickup we meet on Pratt Street or at a Federal Hill corner and time the return so the car pulls up as you walk out."
-      },
-      {
         "q": "How much does Camden Yards transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is Camden Yards busiest?",
-        "a": "The Orioles play home games from late March through September, with October postseason dates when the season goes long; gates open 90 minutes before first pitch and Eutaw Street opens earlier for Friday and Saturday games."
-      },
-      {
         "q": "Can you carry a group to Oriole Park at Camden Yards?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Oriole Park at Camden Yards?",
@@ -9422,13 +9366,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -9440,20 +9384,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at the University of Maryland?",
-        "a": "We drop at the Stamp Student Union circle, SECU Stadium's Gate B on Stadium Drive, the Xfinity Center loop or the dorm curb for move-in, and pick up at a pre-set corner on Campus Drive or at The Hotel at the University of Maryland."
-      },
-      {
         "q": "How much does UMD transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is UMD busiest?",
-        "a": "The calendar peaks at August move-in, Maryland Day in late April, commencement in mid-to-late May, Terps football Saturdays at SECU Stadium from September through November and Xfinity Center basketball from November through March."
-      },
-      {
         "q": "Can you carry a group to the University of Maryland?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the University of Maryland?",
@@ -9609,13 +9545,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -9627,20 +9563,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at Navy-Marine Corps Memorial Stadium?",
-        "a": "We drop at the Taylor Avenue or Farragut Road gates and pick up at a pre-set corner on Cedar Park Road or in West Annapolis, or at your downtown hotel if you would rather walk to City Dock after the game and let the lots empty."
-      },
-      {
         "q": "How much does Navy-Marine Corps Stadium transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is Navy-Marine Corps Stadium busiest?",
-        "a": "Navy football home games run September through November, the Naval Academy graduation and commissioning ceremony fills the stadium in late May, and Navy lacrosse plays here in the spring; the Blue and Gold parking lots open four hours before kickoff."
-      },
-      {
         "q": "Can you carry a group to Navy-Marine Corps Memorial Stadium?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Navy-Marine Corps Memorial Stadium?",
@@ -9796,13 +9724,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -9814,20 +9742,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at National Harbor?",
-        "a": "We drop at the Gaylord National porte-cochère, the MGM valet circle or the Waterfront Street curb by the Capital Wheel, and we pick up wherever you finish — a restaurant, the casino or the Tanger Outlets — with the car staged out of the garage queue."
-      },
-      {
         "q": "How much does National Harbor transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is National Harbor busiest?",
-        "a": "The Gaylord National's ICE! runs from mid-November through New Year's, MGM National Harbor hosts headliners year-round, and the convention calendar peaks in spring and fall; the Capital Wheel and the waterfront restaurants are busiest on summer weekends."
-      },
-      {
         "q": "Can you carry a group to National Harbor?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at National Harbor?",
@@ -9983,13 +9903,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -10001,20 +9921,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at Chesapeake Bay Events?",
-        "a": "We drop at the venue's front entrance or the marina gate, hold the vehicle for wedding parties and boat-show visitors, and time Eastern Shore returns around the Bay Bridge traffic so nobody watches the sunset from a standstill."
-      },
-      {
         "q": "How much does Chesapeake Bay events transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is Chesapeake Bay events busiest?",
-        "a": "The Bay calendar runs from the Bay Bridge Boat Show and the spring sailboat show in April, through Naval Academy commissioning week and the Blue Angels in late May, summer regattas and waterfront weddings, the October boat shows and the Bay Bridge Run in November."
-      },
-      {
         "q": "Can you carry a group to Chesapeake Bay Events?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at Chesapeake Bay Events?",
@@ -10170,13 +10082,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -10188,20 +10100,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at the Annapolis Boat Shows?",
-        "a": "We drop at the Compromise Street or Main Street curb a block from the show gates, or at the stadium shuttle lot if you prefer, and pick up at a downtown hotel or an Eastport restaurant so the car never enters the closed streets."
-      },
-      {
         "q": "How much does the Annapolis Boat Show transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is the Annapolis Boat Show busiest?",
-        "a": "The United States Sailboat Show runs Thursday through Sunday over the second weekend of October, followed by the Powerboat Show the next weekend; the Annapolis Spring Sailboat Show comes in late April and the Bay Bridge Boat Show in Stevensville the same month."
-      },
-      {
         "q": "Can you carry a group to the Annapolis Boat Shows?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the Annapolis Boat Shows?",
@@ -10357,13 +10261,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -10375,20 +10279,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at the Maryland Renaissance Festival?",
-        "a": "We drop at the front gate on Crownsville Road ahead of the parking line and pick up at the same gate or a pre-set spot on Generals Highway; costumes, turkey legs and pottery all ride home in the back of an SUV or Sprinter."
-      },
-      {
         "q": "How much does the Renaissance Festival transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is the Renaissance Festival busiest?",
-        "a": "The festival runs weekends from late August through late October, Saturdays and Sundays plus Labor Day Monday, from 10 a.m. to 7 p.m.; the October weekends are the busiest and rain-day mud is part of the tradition."
-      },
-      {
         "q": "Can you carry a group to the Maryland Renaissance Festival?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the Maryland Renaissance Festival?",
@@ -10544,13 +10440,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "airport runs with beach or golf luggage"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "wedding parties, corporate teams and groups"
       },
       {
@@ -10562,20 +10458,12 @@ export const MARYLAND_PAGES = [
     ],
     "faqs": [
       {
-        "q": "Where does the chauffeur drop off and pick up at the Preakness Stakes?",
-        "a": "We drop at the clubhouse or general-admission gate and stage the vehicle at a pre-set corner outside the closure perimeter — on Race Track Road or MD-198 at Laurel, or on Northern Parkway at Pimlico — so the ride home starts within minutes of the last race."
-      },
-      {
         "q": "How much does the Preakness transportation cost?",
         "a": "Point-to-point trips are one flat rate by vehicle and pickup address; if you want the car to wait through the event, we quote an hourly rate with a minimum instead. Either way the price is confirmed before you book and never surges on event night. Call (877) 609-1919 for a quote."
       },
       {
-        "q": "When is the Preakness busiest?",
-        "a": "The Preakness runs on the third Saturday in May, with Black-Eyed Susan Day the Friday before. The 2026 running was held at Laurel Park while Pimlico is rebuilt, and the race is scheduled to return to the new Pimlico on Park Heights Avenue in May 2027 — confirm the venue when you book."
-      },
-      {
         "q": "Can you carry a group to the Preakness Stakes?",
-        "a": "Yes. Lincoln Navigator and Chevrolet Suburban SUVs seat six, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
+        "a": "Yes. Lincoln Navigator SUVs seat six, Chevrolet Suburbans seat five, Mercedes Sprinter vans carry up to 13 and stretch limousines seat eight; larger parties ride in multiple coordinated vehicles that arrive together."
       },
       {
         "q": "What about parking at the Preakness Stakes?",
@@ -10665,7 +10553,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "label": "Group size",
-        "value": "1 to 14 per vehicle"
+        "value": "1 to 13 per vehicle"
       },
       {
         "label": "Pricing",
@@ -10767,13 +10655,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "sales teams with sample cases"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "conference groups and dine-arounds"
       },
       {
@@ -10954,13 +10842,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "sailing crews with sea bags"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "reunion groups and wedding guests"
       },
       {
@@ -10985,7 +10873,7 @@ export const MARYLAND_PAGES = [
       },
       {
         "q": "Do you have room for sailing gear and multiple suitcases?",
-        "a": "A Chevrolet Suburban or Lincoln Navigator carries six passengers with sea bags and luggage; a Mercedes Sprinter takes up to 13 for a charter crew or reunion group."
+        "a": "A Lincoln Navigator carries six passengers and a Chevrolet Suburban five, with sea bags and luggage; a Mercedes Sprinter takes up to 13 for a charter crew or reunion group."
       },
       {
         "q": "Can you continue past Annapolis to Kent Island or the Eastern Shore?",
@@ -11140,13 +11028,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "conference attendees with display cases"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "delegations and tour groups landing together"
       },
       {
@@ -11328,13 +11216,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "bridal party with gowns and garment bags"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "hotel-block guest shuttle loops"
       },
       {
@@ -11516,13 +11404,13 @@ export const MARYLAND_PAGES = [
       {
         "name": "Chevrolet Suburban",
         "cls": "Luxury SUV",
-        "seats": 6,
+        "seats": 5,
         "best": "long-haul travelers with extra bags"
       },
       {
         "name": "Mercedes Sprinter van",
         "cls": "Executive van",
-        "seats": 14,
+        "seats": 13,
         "best": "tour groups and delegations"
       },
       {
@@ -11598,7 +11486,7 @@ export const MARYLAND_PAGES = [
   ...MARYLAND_BATCH10,
   ...MARYLAND_BATCH11,
   ...MARYLAND_BATCH12,
-  ...MARYLAND_BATCH13,
+  ...MARYLAND_BATCH13
 ];
 
 // Every page carries five FAQs (visible block + FAQPage schema).

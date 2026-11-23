@@ -11,14 +11,14 @@ import { ensureFiveFaqs } from "@/lib/faqExtras";
 
 const AIRPORT_FAQS = ensureFiveFaqs([
   { q: "Which airports does MSY Limo Service cover?", a: "We serve MSY (Louis Armstrong New Orleans International) and NEW (Lakefront Airport). Every transfer includes real-time flight tracking and complimentary wait time." },
-  { q: "How much wait time is included with an airport pickup?", a: "45 minutes of complimentary wait time on domestic arrivals, 60 minutes on international arrivals, and 15 minutes for departures — we track your flight so delays never cost you extra." },
-  { q: "Where does my chauffeur meet me at MSY?", a: "Standard pickups meet you at the arrivals curb; with meet-and-greet service, your chauffeur waits inside baggage claim with a personalized sign and helps with luggage." },
+  { q: "How much wait time is included with an airport pickup?", a: "Domestic arrivals include 45 minutes of complimentary wait time, international arrivals include 60 minutes, and departures include 15 minutes. We track your flight, so delays never cost you extra." },
+  { q: "Where does my chauffeur meet me at MSY?", a: "Standard pickups meet you at the arrivals curb. With meet-and-greet service, your chauffeur waits inside baggage claim with a personalized sign and helps with your luggage." },
   { q: "Do you offer flat rates for MSY airport car service?", a: "Yes — every airport transfer is a flat rate quoted by vehicle class and confirmed at booking, with no surge pricing at any hour or event. Call (877) 609-1919 for a quote." },
   { q: "How far in advance should I book MSY airport transportation?", a: "A few days ahead is fine for most dates. Book further ahead — two to four weeks — for Mardi Gras, Jazz Fest, a Saints playoff weekend, or any date near a major citywide event, when Sprinter vans and limousines sell out first." },
   { q: "Can you handle a group arriving on multiple flights?", a: "Yes. Tell us each flight number when you book and we'll track every leg separately, consolidating pickups into one or more vehicles once everyone has landed." },
   { q: "Do you serve destinations beyond New Orleans from MSY?", a: "Yes. We run flat-rate, flight-tracked transfers from MSY to Baton Rouge, the Northshore, Houma, Lafayette, Lake Charles and dozens of other Louisiana cities and towns, in addition to every New Orleans-area neighborhood." },
-  { q: "What's the difference between a standard pickup and meet-and-greet?", a: "A standard pickup meets you at the arrivals curb after you've collected your bags; meet-and-greet puts your chauffeur inside baggage claim holding a sign with your name, which is worth choosing if you're unfamiliar with the terminal or traveling with young children." },
-  { q: "Is it cheaper to book a car service than take Uber from MSY?", a: "Often comparable or cheaper once you account for rideshare surge pricing at peak times, with no matching delay and no walk to a separate pickup zone — see our Uber pickup location guide and cost comparison for the full numbers." },
+  { q: "What's the difference between a standard pickup and meet-and-greet?", a: "A standard pickup meets you at the arrivals curb after you've collected your bags. Meet-and-greet puts your chauffeur inside baggage claim holding a sign with your name. It is worth choosing if you're unfamiliar with the terminal or traveling with young children." },
+  { q: "Is it cheaper to book a car service than take Uber from MSY?", a: "Often it is comparable or cheaper once you account for rideshare surge pricing at peak times. There is also no matching delay and no walk to a separate pickup zone. See our Uber pickup location guide and cost comparison for the full numbers." },
   { q: "Can you pick up at Lakefront Airport (NEW) instead of MSY?", a: "Yes. We run the same flat-rate, flight-tracked service to and from New Orleans Lakefront Airport for private and charter flight arrivals." },
 ], { slug: "airport" });
 const airportFaqSchema = buildFaqSchema(AIRPORT_FAQS);
@@ -125,7 +125,7 @@ const AirportPage = () => {
             >
               <motion.img 
                 src="/images/stock/u-1436491865332.webp" 
-                alt="MSY Limo Service airport transportation New Orleans MSY airport" 
+                alt="Airplane wing above the clouds at sunrise" 
                 className="rounded-2xl shadow-2xl shadow-amber-500/10 border border-amber-500/20"
                 whileHover={{ scale: 1.03 }}
                 transition={{ duration: 0.3 }}

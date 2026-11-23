@@ -5,48 +5,48 @@ import { ChevronDown } from "lucide-react";
 export const faqData = [
   {
     id: "faq-0",
-    question: "How far in advance should I book?",
-    answer: "Book by the night before at the latest — earlier for pre-dawn departures, festival weekends, Mardi Gras, and cruise embarkation days when vehicles sell out. Same-day requests are accommodated whenever a vehicle is available, and our line answers 24/7 at (877) 609-1919."
+    question: "How early should I reserve my ride?",
+    answer: "Reserving a day ahead is the safe plan, and earlier still for pre-dawn flights out of MSY, festival weekends, Mardi Gras and cruise embarkation days, when our vehicles fill up first. We take same-day requests whenever a car is free. Our phone line at (877) 609-1919 is staffed 24/7."
   },
   {
     id: "faq-1",
     question: "How do I book MSY airport car service?",
-    answer: "Book online through our reservation system or call (877) 609-1919 — our dispatch desk answers 24/7. Provide your flight number and we handle the rest, including real-time flight tracking and complimentary wait time at Louis Armstrong International."
+    answer: "Reserve online or phone (877) 609-1919, where dispatch picks up around the clock. Give us your flight number when you book. From there we watch the flight and hold your complimentary wait time at Louis Armstrong New Orleans International."
   },
   {
     id: "faq-2",
     question: "What makes MSY Limo different from a taxi or rideshare?",
-    answer: "Flat rates confirmed at booking with no surge pricing, a guaranteed reserved chauffeur, late-model luxury vehicles, and commercial insurance. We are a Licensed & Insured Louisiana Carrier — every trip is driven by a background-checked, professionally trained chauffeur."
+    answer: "Your price is flat and set when you book, with no surge, and your chauffeur is reserved for you instead of pulled from a queue. MSY Limo Service is a Licensed & Insured Louisiana Carrier running late-model, commercially insured vehicles. Every ride is handled by a background-checked, professionally trained chauffeur."
   },
   {
     id: "faq-3",
     question: "What areas do you serve around New Orleans?",
-    answer: "The entire Greater New Orleans metro and beyond: downtown, the French Quarter, Metairie, Kenner, Gretna and the West Bank, Slidell, Mandeville, Covington, Hammond, and long-distance transfers to Baton Rouge and the Gulf Coast."
+    answer: "We cover all of Greater New Orleans, from the French Quarter, the CBD and downtown to Metairie, Kenner, Gretna and the rest of the West Bank. North and east of the city we serve Slidell, Mandeville, Covington and Hammond. Longer transfers to Baton Rouge and the Gulf Coast are available as well."
   },
   {
     id: "faq-4",
     question: "What happens if my flight into MSY is delayed?",
-    answer: "Nothing changes for you. We track every inbound flight in real time and adjust your pickup automatically, with 45 minutes of complimentary wait time on domestic arrivals and 60 minutes on international arrivals."
+    answer: "You don't have to do anything. Dispatch watches every inbound flight into MSY and shifts your pickup to the real landing time. Domestic arrivals include 45 minutes of free waiting and international arrivals include 60."
   },
   {
     id: "faq-5",
     question: "Which vehicles are best for weddings or group nights out?",
-    answer: "For weddings, our stretch limousines accommodate the whole wedding party. For family outings or group celebrations, the Lincoln Navigator seats up to 6 and the Mercedes Sprinter van carries up to 13 passengers in comfort."
+    answer: "A stretch limousine carries the bridal party together in classic style. For family outings and group celebrations around New Orleans, the Lincoln Navigator seats six and the Mercedes Sprinter van seats up to 13."
   },
   {
     id: "faq-6",
     question: "Are there hidden charges or taxes on top of my quote?",
-    answer: "No. We believe in transparent pricing — all taxes and fees are included in the flat rate you confirm at booking. There are no hidden charges or surprise fees, regardless of traffic, events, or time of day."
+    answer: "No. Taxes and fees are already built into the flat rate you confirm when you book. Traffic on I-10, a big event downtown or a late-night pickup won't change that price."
   },
   {
     id: "faq-7",
     question: "What is your cancellation policy?",
-    answer: "Sedans and SUVs can be cancelled free of charge up to 3 hours before your scheduled pickup time. Sprinter vans, limousines and special-event bookings (weddings, proms, festivals and group events) can be cancelled free of charge up to 12 hours before pickup. Cancellations inside those windows may be subject to a fee."
+    answer: "Sedan and SUV rides can be called off at no cost up to three hours ahead. Sprinter vans, limousines and special-event bookings such as weddings, proms, festivals and group outings need 12 hours' notice to cancel free. A fee may apply after those cutoffs."
   },
   {
     id: "faq-8",
     question: "Do you provide corporate car service at MSY airport?",
-    answer: "Yes. We offer corporate accounts with priority booking, consolidated monthly billing, and meet-and-greet service for arriving clients. Hourly charters are available for roadshows and multi-stop business days."
+    answer: "Yes. Corporate accounts come with priority booking, one consolidated monthly invoice and meet-and-greet for clients arriving at MSY. Hourly charters cover roadshows and multi-stop days around the CBD and beyond."
   }
 ];
 

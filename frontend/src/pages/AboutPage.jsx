@@ -10,10 +10,10 @@ import PageFaq from "@/components/PageFaq";
 import { ensureFiveFaqs } from "@/lib/faqExtras";
 
 const ABOUT_FAQS = ensureFiveFaqs([
-  { q: "Is MSY Limo Service licensed and insured?", a: "Yes — we operate as a Licensed & Insured Louisiana Carrier with commercial insurance on every vehicle and background-checked, professionally trained chauffeurs." },
-  { q: "What areas does MSY Limo Service cover?", a: "The entire Greater New Orleans metro — downtown, the French Quarter, Metairie, Kenner, the West Bank, and the Northshore — plus long-distance service to Baton Rouge, Hammond, and the Gulf Coast." },
-  { q: "What services do you offer?", a: "MSY airport transfers, corporate car service, wedding limousines, cruise port transfers, special events, Saints game day transportation, and hourly charters." },
-  { q: "How can I reach MSY Limo Service?", a: "Call (877) 609-1919 any time — dispatch answers 24/7 — or book online through our reservation system." },
+  { q: "Is MSY Limo Service licensed and insured?", a: "Yes. We operate as a Licensed & Insured Louisiana Carrier, and every vehicle carries commercial insurance. Our chauffeurs are background-checked and professionally trained." },
+  { q: "What areas does MSY Limo Service cover?", a: "We serve the entire Greater New Orleans metro, including downtown, the French Quarter, Metairie, Kenner, the West Bank and the Northshore. We also run long-distance service to Baton Rouge, Hammond and the Gulf Coast." },
+  { q: "What services do you offer?", a: "We handle MSY airport transfers, corporate car service, wedding limousines and cruise port transfers. We also cover special events, Saints game day transportation and hourly charters." },
+  { q: "How can I reach MSY Limo Service?", a: "Call (877) 609-1919 at any hour, because dispatch answers 24/7. You can also book online through our reservation system." },
 ], { slug: "about" });
 const aboutFaqSchema = buildFaqSchema(ABOUT_FAQS);
 
@@ -120,14 +120,14 @@ const AboutPage = () => {
             >
               <motion.img 
                 src="/images/stock/u-1687634365981.webp" 
-                alt="Luxury sedan for New Orleans limo service" 
+                alt="Black luxury SUV parked at night outside a building entrance" 
                 className="rounded-lg shadow-xl"
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.3 }}
               />
               <motion.img 
                 src="/images/stock/u-1739789750796.webp" 
-                alt="Professional chauffeur in New Orleans" 
+                alt="Close-up of a black convertible with its side mirror" 
                 className="rounded-lg mt-8 shadow-xl"
                 whileHover={{ scale: 1.05 }}
                 transition={{ duration: 0.3 }}

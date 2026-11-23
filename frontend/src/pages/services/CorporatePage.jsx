@@ -15,11 +15,11 @@ const CORPORATE_FAQS = ensureFiveFaqs([
   { q: "Do you handle roadshows and multi-stop itineraries?", a: "Yes. Hourly charters keep a dedicated chauffeur and vehicle with your team all day for investor roadshows, site visits, and multi-office schedules across the New Orleans metro and Baton Rouge." },
   { q: "Are your chauffeurs suitable for executive travel?", a: "All chauffeurs are background-checked, professionally trained, and discreet. As a Licensed & Insured Louisiana Carrier, we meet corporate duty-of-care requirements with commercial insurance on every vehicle." },
   { q: "Can you run a recurring employee or conference shuttle?", a: "Yes. Shuttle contracts are scheduled and billed as a recurring service rather than one-off trips — see our corporate shuttle service page for how that's set up." },
-  { q: "Do you serve corporate travel outside New Orleans?", a: "Yes, including Baton Rouge, the Northshore, and Louisiana's oil, gas, maritime and legal corridors, all billed through the same corporate account." },
+  { q: "Do you serve corporate travel outside New Orleans?", a: "Yes, including Baton Rouge, the Northshore, and Louisiana's oil, gas, maritime and legal corridors. All of it is billed through the same corporate account." },
   { q: "Can we set a spending or approval policy on our account?", a: "Yes. Corporate accounts can be configured with traveler profiles, approval workflows and consolidated monthly invoicing to match your internal policy." },
-  { q: "Is there a minimum commitment to open a corporate account?", a: "No. There's no setup cost and no minimum monthly spend — we configure the account around however much or little travel your team actually books." },
+  { q: "Is there a minimum commitment to open a corporate account?", a: "No. There's no setup cost and no minimum monthly spend. We configure the account around however much or little travel your team actually books." },
   { q: "Can you handle a multi-stop corporate roadshow across Louisiana?", a: "Yes. One dedicated chauffeur and vehicle stays with your team for the full itinerary across New Orleans, Metairie and Baton Rouge — see our corporate roadshow transportation page for how that's planned." },
-  { q: "Do you provide transportation for visiting board members or VIP executives?", a: "Yes, with a black car or executive sedan, a discreet chauffeur, and meet-and-greet available at MSY for anyone your company flies in for a board meeting or site visit." },
+  { q: "Do you provide transportation for visiting board members or VIP executives?", a: "Yes, with a black car or executive sedan and a discreet chauffeur. Meet-and-greet is available at MSY for anyone your company flies in for a board meeting or site visit." },
 ], { slug: "corporate" });
 const corporateFaqSchema = buildFaqSchema(CORPORATE_FAQS);
 
@@ -128,7 +128,7 @@ const CorporatePage = () => {
             >
               <motion.img 
                 src="/images/stock/u-1769787301187.webp" 
-                alt="Executive in suit with luxury black SUV fleet for corporate transportation in New Orleans" 
+                alt="Man in a suit walking toward black SUVs in a parking lot" 
                 className="rounded-2xl shadow-2xl shadow-amber-500/10 border border-amber-500/20"
                 whileHover={{ scale: 1.03 }}
                 transition={{ duration: 0.3 }}

@@ -6,6 +6,7 @@ import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SEO, { buildFaqSchema } from "@/components/SEO";
 import { LOCAL_BUSINESS_SCHEMA } from "@/lib/localBusinessSchema";
+import { imageAlt } from "@/lib/imageAlt";
 import { getSeoBlogPostBySlug, BLOG_POSTS as seoBlogPosts } from "@/data/blogPostsData";
 import { GUIDES } from "@/data/guides";
 
@@ -107,7 +108,7 @@ const BlogPostPage = ({ guideSlug }) => {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6 }}
             src={post.image}
-            alt={post.title}
+            alt={imageAlt(post.image)}
             className="w-full aspect-video object-cover rounded-2xl border border-amber-500/20"
           />
         </div>

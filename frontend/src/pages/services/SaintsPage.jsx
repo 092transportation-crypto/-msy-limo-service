@@ -10,12 +10,12 @@ import PageFaq from "@/components/PageFaq";
 import { ensureFiveFaqs } from "@/lib/faqExtras";
 
 const SAINTS_FAQS = ensureFiveFaqs([
-  { q: "Do you provide transportation to Saints games at the Superdome?", a: "Yes — door-to-door game day service from anywhere in Greater New Orleans with drop-off near the Caesars Superdome entrance and a scheduled post-game pickup." },
+  { q: "Do you provide transportation to Saints games at the Superdome?", a: "Yes. We run door-to-door game day service from anywhere in Greater New Orleans, with drop-off near the Caesars Superdome entrance. Your post-game pickup is scheduled in advance." },
   { q: "Can you drop our group at a tailgate spot?", a: "Absolutely. We deliver groups to Champions Square or your preferred tailgate location hours before kickoff, with SUVs and Sprinter vans for larger crews." },
-  { q: "How do post-game pickups work?", a: "Your chauffeur stages at a pre-agreed pickup point and monitors the game clock, so you're rolling shortly after the final whistle instead of sitting in garage traffic." },
+  { q: "How do post-game pickups work?", a: "Your chauffeur stages at a pre-agreed pickup point and monitors the game clock. You're rolling shortly after the final whistle instead of sitting in garage traffic." },
   { q: "Do you offer season packages for Saints home games?", a: "Yes — season ticket holders can set up recurring game-day bookings at discounted rates. Call (877) 609-1919 to arrange your season schedule." },
   { q: "Can you handle playoff or prime-time games with later kickoffs?", a: "Yes. Playoff and Sunday/Monday night games carry different traffic and parking patterns than a 1 p.m. kickoff, and our chauffeurs plan the pickup and staging point around the specific game time." },
-  { q: "Do you also run Pelicans game day transportation at the Smoothie King Center?", a: "Yes, with the same door-to-door and post-game pickup model — see our Pelicans game day guide for arena-specific details." },
+  { q: "Do you also run Pelicans game day transportation at the Smoothie King Center?", a: "Yes, with the same door-to-door and post-game pickup model. Our Pelicans game day guide has the arena-specific details." },
 ], { slug: "saints" });
 const saintsFaqSchema = buildFaqSchema(SAINTS_FAQS);
 
@@ -162,7 +162,7 @@ const SaintsPage = () => {
             >
               <motion.img 
                 src="/images/stock/u-1706092647576.webp" 
-                alt="New Orleans Saints game day limo transportation Superdome" 
+                alt="Football players making a tackle during a game" 
                 className="rounded-2xl shadow-2xl shadow-amber-500/10 border border-amber-500/20"
                 whileHover={{ scale: 1.03 }}
                 transition={{ duration: 0.3 }}
@@ -274,7 +274,7 @@ const SaintsPage = () => {
             >
               <motion.img 
                 src="/images/stock/u-1767584413129.webp" 
-                alt="Football stadium New Orleans Saints game transportation" 
+                alt="Aerial view of a New England football stadium at sunset" 
                 className="rounded-2xl shadow-2xl shadow-amber-500/10 border border-amber-500/20"
                 whileHover={{ scale: 1.03 }}
                 transition={{ duration: 0.3 }}
@@ -338,7 +338,7 @@ const SaintsPage = () => {
               {[
                 { package: "Standard Game Day (Sedan)", desc: "1-3 passengers", price: "From $150 round-trip" },
                 { package: "Premium Game Day (SUV)", desc: "1-6 passengers", price: "From $250 round-trip" },
-                { package: "Group Package (Sprinter)", desc: "7-14 passengers", price: "From $450 round-trip" },
+                { package: "Group Package (Sprinter)", desc: "7-13 passengers", price: "From $450 round-trip" },
                 { package: "VIP Tailgate Package", desc: "Includes 4-hour wait time", price: "From $400" },
               ].map((item, i) => (
                 <motion.div 

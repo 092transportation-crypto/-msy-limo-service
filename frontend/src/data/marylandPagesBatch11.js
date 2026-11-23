@@ -20,8 +20,8 @@ const VEHICLES = [
   { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" },
   { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" },
   { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" },
-  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with extra luggage" },
-  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" },
+  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with extra luggage" },
+  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" },
   { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" },
 ];
 const vehicles = () => VEHICLES.map((v) => ({ ...v }));
@@ -1377,8 +1377,8 @@ export const MARYLAND_BATCH11 = [
     vehicles: [
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "the family car" },
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "family groups and luggage" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "out-of-town family airport transfers" },
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "larger family groups traveling together" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "out-of-town family airport transfers" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "larger family groups traveling together" },
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "immediate family transport" },
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "memorial processions when requested" },
     ],
@@ -1587,8 +1587,8 @@ export const MARYLAND_BATCH11 = [
     vehicles: [
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "a day at the rail with friends" },
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "clubhouse groups" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "corporate hospitality outings" },
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "larger groups of six to thirteen" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "corporate hospitality outings" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "larger groups of six to thirteen" },
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "a stylish arrival for stakes days" },
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "a celebratory group outing" },
     ],
@@ -1662,8 +1662,8 @@ export const MARYLAND_BATCH11 = [
     vehicles: [
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "a quick stop before a flight" },
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "small group nights out" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport layover stops" },
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "larger group casino nights" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport layover stops" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "larger group casino nights" },
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "a stylish casino arrival" },
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "birthday and bachelor/bachelorette groups" },
     ],
@@ -1737,8 +1737,8 @@ export const MARYLAND_BATCH11 = [
     vehicles: [
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "a couple's evening cruise" },
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "small group bookings" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "families heading to the wharf" },
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "group and corporate event bookings" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "families heading to the wharf" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "group and corporate event bookings" },
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "a polished dinner-cruise arrival" },
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "celebratory group outings" },
     ],
@@ -2015,14 +2015,14 @@ export const MARYLAND_BATCH11 = [
     ],
     vehicles: [
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs and corporate travel" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs and corporate travel" },
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo travelers who don't need SUV capacity" },
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" },
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "groups larger than SUV capacity" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "groups larger than SUV capacity" },
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "celebrations where the vehicle is part of the event" },
     ],
     faqs: [
-      { q: "What black SUVs are in the fleet?", a: "Lincoln Navigators and Chevrolet Suburbans, both late-model and seating up to six passengers with luggage room." },
+      { q: "What black SUVs are in the fleet?", a: "Lincoln Navigators, which seat six, and Chevrolet Suburbans, which seat five. Both are late-model with luggage room." },
       { q: "When should I book a black SUV instead of a sedan?", a: "When you have more passengers, more luggage, or simply prefer the extra room — families and small executive groups are common SUV bookings." },
       { q: "Can a black SUV reach narrow Garden District or Uptown streets?", a: "Generally yes, more easily than a stretch limousine, though we still check your exact address in advance." },
       { q: "Is black SUV pricing flat for airport transfers?", a: "Yes, confirmed before you book by vehicle class, with no surge pricing." },
@@ -2091,10 +2091,10 @@ export const MARYLAND_BATCH11 = [
     vehicles: [
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" },
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "narrow-street venues a limo can't reach" },
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "larger wedding parties and groups" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "larger wedding parties and groups" },
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "couples and smaller celebrations" },
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "a VIP arrival alternative to a limo" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "group outings with luggage or gear" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "group outings with luggage or gear" },
     ],
     faqs: [
       { q: "Does a stretch limo rental include a chauffeur?", a: "Yes, every rental includes a professional, licensed chauffeur — we don't offer self-drive rentals." },

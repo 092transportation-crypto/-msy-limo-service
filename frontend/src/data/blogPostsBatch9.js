@@ -197,7 +197,7 @@ export const BLOG_POSTS_BATCH9 = [
     `,
     faqs: [
       { q: "How far ahead should we book transportation for a bachelorette weekend?", a: "Two to three weeks is a safe window, especially for a spring or fall weekend when wedding-season demand is highest for stretch limos and Sprinter vans." },
-      { q: "Can one vehicle handle our whole group for the weekend?", a: "Yes. A Sprinter van seats up to 14 for airport runs and daytime activities, and a stretch limousine or party-ready SUV works well for the big Saturday night out." },
+      { q: "Can one vehicle handle our whole group for the weekend?", a: "Yes. A Sprinter van seats up to 13 for airport runs and daytime activities, and a stretch limousine or party-ready SUV works well for the big Saturday night out." },
       { q: "Should we book one ride for Saturday night or several?", a: "One reserved vehicle for the whole group is simpler and keeps everyone together, rather than splitting into separate rideshares that can get separated in a crowded nightlife district." },
       { q: "Can we book transportation for the entire weekend at once?", a: "Yes. Most groups reserve airport transfers, daytime touring and the Saturday night out as one coordinated weekend booking." },
       { q: "What's the best way to get the group to the airport together on Sunday?", a: "Coordinate departure flight times where possible so one Sprinter van handles everyone's airport run instead of splitting the group at checkout." },

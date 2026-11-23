@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import { imageAlt } from "@/lib/imageAlt";
 import { motion } from "framer-motion";
 import DOMPurify from "dompurify";
 import Navigation from "@/components/Navigation";
@@ -15,8 +16,8 @@ const seoBlogPosts = [...GUIDES, ...datedPosts];
 import { Calendar, Clock, ArrowRight, User, Tag, Share2, Facebook, Twitter, Linkedin, Link2, Check } from "lucide-react";
 
 const BLOG_FAQS = ensureFiveFaqs([
-  { q: "What topics does the MSY Limo blog cover?", a: "MSY airport transportation guides, car service vs. rideshare comparisons, corporate travel tips, and local New Orleans travel advice — from the French Quarter to the Northshore." },
-  { q: "How do I book a ride after reading a guide?", a: "Book online through our reservation system or call (877) 609-1919 — dispatch answers 24/7 and every quote is a flat rate confirmed before you ride." },
+  { q: "What topics does the MSY Limo blog cover?", a: "The blog covers MSY airport transportation guides, car service vs. rideshare comparisons and corporate travel tips. It also shares local New Orleans travel advice, from the French Quarter to the Northshore." },
+  { q: "How do I book a ride after reading a guide?", a: "Book online through our reservation system or call (877) 609-1919, where dispatch answers 24/7. Every quote is a flat rate confirmed before you ride." },
   { q: "Do you publish route-specific pricing information?", a: "Our route pages and guides explain flat-rate pricing by vehicle class. For an exact quote on any trip, call (877) 609-1919 with your pickup and drop-off details." },
 ], { slug: "blogs" });
 const blogFaqSchema = buildFaqSchema(BLOG_FAQS);
@@ -677,7 +678,7 @@ const BlogsPage = () => {
                     <div className="aspect-video overflow-hidden">
                       <img
                         src={post.image}
-                        alt={post.title}
+                        alt={imageAlt(post.image)}
                         className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                         loading="lazy"
                       />
@@ -736,7 +737,7 @@ const BlogsPage = () => {
                   <div className="aspect-video overflow-hidden">
                     <img 
                       src={post.image} 
-                      alt={post.title}
+                      alt={imageAlt(post.image)}
                       className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                     />
                   </div>
@@ -807,7 +808,7 @@ const BlogsPage = () => {
                 <div className="aspect-video overflow-hidden">
                   <img 
                     src={post.image} 
-                    alt={post.title}
+                    alt={imageAlt(post.image)}
                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />

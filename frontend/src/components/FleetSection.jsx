@@ -7,6 +7,7 @@ const fleet = [
     id: 1,
     name: "Mercedes-Benz E-Class 2023+ or similar",
     image: "/images/mercedes-e-class.webp",
+    alt: "Black Mercedes-Benz E-Class sedan",
     passengers: 3,
     luggage: 2,
     category: "Business Sedan",
@@ -16,6 +17,7 @@ const fleet = [
     id: 2,
     name: "BMW 7 Series / Mercedes S-Class 2023+ or similar",
     image: "/images/bmw-7-series.webp",
+    alt: "Black BMW 7 Series sedan parked in an empty lot",
     passengers: 3,
     luggage: 2,
     category: "First Class Sedan",
@@ -25,6 +27,7 @@ const fleet = [
     id: 3,
     name: "Lincoln Nautilus 2023+ or similar",
     image: "/images/lincoln-nautilus.webp",
+    alt: "Dark gray Lincoln Nautilus SUV",
     passengers: 3,
     luggage: 4,
     category: "Midsize SUV",
@@ -33,7 +36,8 @@ const fleet = [
   {
     id: 4,
     name: "Chevrolet Suburban 2023+ or similar",
-    image: "/images/chevy-suburban.webp",
+    image: "/images/chevrolet-suburban.webp",
+    alt: "Black Chevrolet Suburban SUV",
     passengers: 5,
     luggage: 5,
     category: "Luxury SUV",
@@ -42,7 +46,8 @@ const fleet = [
   {
     id: 5,
     name: "Lincoln Navigator 2026+ or similar",
-    image: "/images/cadillac-escalade.webp",
+    image: "/images/lincoln-navigator.webp",
+    alt: "Black Lincoln Navigator SUV",
     passengers: 6,
     luggage: 5,
     category: "Premium SUV",
@@ -52,6 +57,7 @@ const fleet = [
     id: 6,
     name: "Mercedes Sprinter 2023+ or similar",
     image: "/images/sprinter-shuttle-seats.webp",
+    alt: "Rows of gray passenger seats inside a Mercedes-Benz Sprinter shuttle",
     passengers: 13,
     luggage: 13,
     category: "Sprinter Shuttle",
@@ -61,6 +67,7 @@ const fleet = [
     id: 7,
     name: "Mercedes Sprinter 2023+ or similar",
     image: "/images/mercedes-sprinter.webp",
+    alt: "Front view of a black Mercedes-Benz Sprinter van",
     passengers: 13,
     luggage: 13,
     category: "Sprinter Executive",
@@ -83,14 +90,14 @@ const FleetSection = () => {
             <span className="text-white">Luxury </span>
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-yellow-300">Vehicles</span>
           </h2>
-          <p className="text-white/60 max-w-2xl mx-auto text-lg">Choose from our meticulously maintained fleet of premium vehicles</p>
+          <p className="text-white/60 max-w-2xl mx-auto text-lg">Sedans, SUVs and Sprinter vans, kept spotless for MSY runs and nights out in New Orleans</p>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
           {fleet.map((vehicle) => (
             <div key={vehicle.id} className="bg-gray-900/50 backdrop-blur-sm border border-amber-500/20 rounded-2xl overflow-hidden group hover:border-amber-500/50 transition-all">
               <div className="relative h-48 overflow-hidden bg-gradient-to-br from-gray-800 to-gray-900">
-                <img src={vehicle.image} alt={`${vehicle.name} — MSY airport car service and New Orleans black car service`} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
+                <img src={vehicle.image} alt={vehicle.alt} className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" />
                 <div className="absolute top-4 left-4">
                   <span className="px-3 py-1 bg-gradient-to-r from-amber-500 to-amber-600 text-black text-xs font-bold rounded-lg">{vehicle.category}</span>
                 </div>

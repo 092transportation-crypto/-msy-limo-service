@@ -11,10 +11,10 @@ import { ensureFiveFaqs } from "@/lib/faqExtras";
 
 const CRUISE_FAQS = ensureFiveFaqs([
   { q: "How far is the New Orleans cruise terminal from MSY airport?", a: "The Port of New Orleans terminals are about 25 minutes from MSY in normal traffic. We time embarkation-day pickups around your ship's boarding window." },
-  { q: "Do you drop off directly at the cruise terminal?", a: "Yes — direct curbside drop-off at the Julia Street and Erato Street terminals with luggage assistance, so you walk straight to check-in." },
+  { q: "Do you drop off directly at the cruise terminal?", a: "Yes. We drop you curbside at the Julia Street and Erato Street terminals and help with your luggage, so you walk straight to check-in." },
   { q: "Can you pick us up after the cruise returns?", a: "Absolutely. We schedule post-cruise pickups around typical debarkation times and monitor ship arrival status, taking you to MSY, your hotel, or home." },
   { q: "Do you handle large cruise groups?", a: "Yes — Sprinter vans seat up to 13 passengers with luggage, and we coordinate multiple vehicles for family reunions and group cruises. Call (877) 609-1919 to arrange it." },
-  { q: "Is it cheaper to park at the cruise terminal or book a car service?", a: "For most travelers, a car service costs about the same as several days of terminal parking once you add in luggage handling and the hassle of finding your car after the cruise — see our cruise parking vs. car service comparison for the full breakdown." },
+  { q: "Is it cheaper to park at the cruise terminal or book a car service?", a: "For most travelers, a car service costs about the same as several days of terminal parking once you add in luggage handling and the hassle of finding your car after the cruise. Our cruise parking vs. car service comparison has the full breakdown." },
   { q: "Can you pick us up from a hotel the night before our cruise?", a: "Yes. Many cruisers fly in a day early and stay at a French Quarter or CBD hotel — we handle both the airport-to-hotel and hotel-to-terminal legs as one coordinated booking." },
 ], { slug: "cruise" });
 const cruiseFaqSchema = buildFaqSchema(CRUISE_FAQS);
@@ -157,7 +157,7 @@ const CruisePage = () => {
             >
               <motion.img 
                 src="/images/stock/u-1710615209322.webp" 
-                alt="New Orleans cruise ship transportation Port of New Orleans" 
+                alt="Carnival cruise ship hull with a small tender boat alongside" 
                 className="rounded-2xl shadow-2xl shadow-amber-500/10 border border-amber-500/20"
                 whileHover={{ scale: 1.03 }}
                 transition={{ duration: 0.3 }}
@@ -342,7 +342,7 @@ const CruisePage = () => {
             >
               <motion.img 
                 src="/images/stock/u-1702722710064.webp" 
-                alt="Luxury cruise ship Caribbean vacation from New Orleans" 
+                alt="Cruise ship anchored off a green, mountainous island" 
                 className="rounded-2xl shadow-2xl shadow-amber-500/10 border border-amber-500/20"
                 whileHover={{ scale: 1.03 }}
                 transition={{ duration: 0.3 }}

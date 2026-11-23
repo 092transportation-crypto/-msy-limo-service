@@ -20,5 +20,17 @@ export const LOCAL_BUSINESS_SCHEMA = {
     addressCountry: "US",
   },
   areaServed: ["New Orleans", "Kenner", "Metairie", "Gretna", "Greater New Orleans Area", "Louisiana"],
+  image: "https://msylimoservice.com/images/msy-logo.png",
+  logo: "https://msylimoservice.com/images/msy-logo.png",
+  sameAs: [
+    "https://www.instagram.com/msylimoservice",
+    "https://www.facebook.com/share/14V52oyJH5B/",
+  ],
   openingHours: "Mo-Su 00:00-23:59",
+  openingHoursSpecification: {
+    "@type": "OpeningHoursSpecification",
+    dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    opens: "00:00",
+    closes: "23:59",
+  },
 };

@@ -6,8 +6,8 @@ const VEHICLES = [
   { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" },
   { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" },
   { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" },
-  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with beach or golf luggage" },
-  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" },
+  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with beach or golf luggage" },
+  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" },
   { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" },
 ];
 
@@ -673,7 +673,7 @@ export const MARYLAND_BATCH5 = [
     metaDescription: "Chauffeured quinceañera limo service in New Orleans. Church to reception transportation, photo stops and guest shuttles. Call (877) 609-1919.",
     stats: [
       { label: "Occasion", value: "Quinceañera church to reception" },
-      { label: "Typical party size", value: "Honoree + court of up to 14" },
+      { label: "Typical party size", value: "Honoree + court of up to 12" },
       { label: "Pricing", value: "Flat rate or hourly" },
       { label: "Availability", value: "24 / 7" },
     ],
@@ -714,7 +714,7 @@ export const MARYLAND_BATCH5 = [
     ],
     vehicles: vehicles(),
     faqs: [
-      { q: "What vehicle fits a full quinceañera court?", a: "A Mercedes Sprinter van comfortably seats the honoree and a court of up to 14 damas and chambelanes, and a stretch limousine works well for smaller courts of 6 to 8." },
+      { q: "What vehicle fits a full quinceañera court?", a: "A Mercedes Sprinter van comfortably seats the honoree and a court of up to 12 damas and chambelanes, and a stretch limousine works well for smaller courts of 6 to 8." },
       { q: "Can you add a photo stop at City Park or the French Quarter?", a: "Yes. Tell us the location and your photographer's timing when you book, and we'll build it into the day's schedule." },
       { q: "Do you coordinate multiple vehicles for the honoree and family?", a: "Yes. We regularly run a second vehicle for parents and grandparents, timed to arrive just ahead of or alongside the honoree." },
       { q: "Is quinceañera transportation booked hourly or as a single trip?", a: "Most families book hourly, as-directed service covering the mass, photos and reception in one continuous booking." },
@@ -1352,18 +1352,18 @@ export const MARYLAND_BATCH5 = [
     metaTitle: "Sprinter Van Rental with Driver | New Orleans",
     metaDescription: "Mercedes Sprinter van rental with a professional driver in New Orleans — groups, weddings, conventions, MSY transfers. Call (877) 609-1919.",
     stats: [
-      { label: "Capacity", value: "Up to 14 passengers" },
+      { label: "Capacity", value: "Up to 13 passengers" },
       { label: "Luggage", value: "Rear cargo area, no roof rack needed" },
       { label: "Pricing", value: "Flat rate or hourly" },
       { label: "Availability", value: "24 / 7" },
     ],
     intro: [
       "A Mercedes Sprinter van with a professional chauffeur covers the gap between a sedan and a party bus: enough seats and luggage room for a wedding party, a convention delegation, or a family reunion flying into MSY together, without renting a vehicle nobody in the group is licensed — or willing — to drive in unfamiliar traffic.",
-      "Our Sprinter vans seat up to 14 passengers with genuine rear cargo space for luggage, golf bags or convention materials, driven by the same licensed, background-checked chauffeurs who handle our sedans and limousines. The group travels together, on one reservation, with one flat-rate or hourly quote.",
+      "Our Sprinter vans seat up to 13 passengers with genuine rear cargo space for luggage, golf bags or convention materials, driven by the same licensed, background-checked chauffeurs who handle our sedans and limousines. The group travels together, on one reservation, with one flat-rate or hourly quote.",
       "Wedding parties use Sprinter vans to move the whole bridal party and groomsmen between getting-ready locations, ceremony and reception without splitting into separate cars; convention groups use them for consistent hotel-to-venue shuttles all week; families flying in together use them to clear MSY baggage claim once and head straight to the hotel as a group.",
     ],
     highlights: [
-      "Seats up to 14 passengers with real cargo room for luggage",
+      "Seats up to 13 passengers with real cargo room for luggage",
       "Flat-rate airport transfers or hourly, as-directed charter",
       "Professional chauffeur included — nobody in your group has to drive",
       "Ideal for wedding parties, conventions, reunions and group MSY arrivals",
@@ -1374,7 +1374,7 @@ export const MARYLAND_BATCH5 = [
       {
         h2: "Who books a Sprinter van",
         paragraphs: [
-          "Wedding parties, corporate teams attending a convention together, multi-generational family trips and any group of 7 to 14 landing at MSY on the same flight are our most common Sprinter van bookings. It's the vehicle that keeps a group together instead of splitting across two or three sedans.",
+          "Wedding parties, corporate teams attending a convention together, multi-generational family trips and any group of 7 to 13 landing at MSY on the same flight are our most common Sprinter van bookings. It's the vehicle that keeps a group together instead of splitting across two or three sedans.",
         ],
       },
       {
@@ -1387,13 +1387,13 @@ export const MARYLAND_BATCH5 = [
         h2: "What's included",
         paragraphs: [
           "Every Sprinter van booking comes with a professionally trained, background-checked chauffeur, a commercially insured vehicle, and the same flat-rate-before-you-ride pricing standard as our sedans and SUVs — no hidden mileage charges or fuel surcharges added after the fact.",
-        "Corporate groups and wedding parties booking a Sprinter van for a full day also appreciate that the same chauffeur stays with the vehicle from the first pickup to the last drop-off, which means no re-briefing a new driver at each stop the way a self-driven rental would require. Unlike a traditional rental van, every trip includes a licensed, background-checked driver and commercial insurance, so nobody in the group needs to worry about navigating an unfamiliar city or carrying the liability of driving a 14-passenger vehicle themselves through unfamiliar New Orleans traffic, one-way streets, tight event parking, and a schedule that leaves no margin for a wrong turn or a missed exit on an unfamiliar interstate while everyone else in the vehicle is counting on getting there on time.",
+        "Corporate groups and wedding parties booking a Sprinter van for a full day also appreciate that the same chauffeur stays with the vehicle from the first pickup to the last drop-off, which means no re-briefing a new driver at each stop the way a self-driven rental would require. Unlike a traditional rental van, every trip includes a licensed, background-checked driver and commercial insurance, so nobody in the group needs to worry about navigating an unfamiliar city or carrying the liability of driving a 13-passenger vehicle themselves through unfamiliar New Orleans traffic, one-way streets, tight event parking, and a schedule that leaves no margin for a wrong turn or a missed exit on an unfamiliar interstate while everyone else in the vehicle is counting on getting there on time.",
         ],
       },
     ],
     vehicles: vehicles(),
     faqs: [
-      { q: "How many passengers fit in a Sprinter van?", a: "Up to 14, with rear cargo space for luggage, golf bags or convention materials in addition to seating." },
+      { q: "How many passengers fit in a Sprinter van?", a: "Up to 13, with rear cargo space for luggage, golf bags or convention materials in addition to seating." },
       { q: "Is the driver included, or do we drive it ourselves?", a: "A professional, background-checked chauffeur is always included — this is chauffeured transportation, not a self-drive rental." },
       { q: "Can we book it for a full wedding day or convention week?", a: "Yes, hourly and multi-day bookings are common for weddings, conventions and touring groups." },
       { q: "Can you pick our group up directly from MSY?", a: "Yes, with flight tracking and complimentary wait time, just like our sedan and SUV airport transfers." },

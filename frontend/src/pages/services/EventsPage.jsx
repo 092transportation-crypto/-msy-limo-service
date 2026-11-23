@@ -10,12 +10,12 @@ import PageFaq from "@/components/PageFaq";
 import { ensureFiveFaqs } from "@/lib/faqExtras";
 
 const EVENTS_FAQS = ensureFiveFaqs([
-  { q: "Do you provide limo service for proms and graduations?", a: "Yes — prom and graduation packages include a professional chauffeur, party-ready vehicles, and parent-approved safety standards from a Licensed & Insured Louisiana Carrier." },
+  { q: "Do you provide limo service for proms and graduations?", a: "Yes. Prom and graduation packages include a professional chauffeur and party-ready vehicles. Parents can count on the safety standards of a Licensed & Insured Louisiana Carrier." },
   { q: "Can you take us to concerts and games at the Superdome or Smoothie King Center?", a: "Absolutely. We drop you at the entrance and schedule a post-event pickup so you skip parking entirely — including Saints game days and major concerts." },
   { q: "How late do you operate for events?", a: "24/7. Late-night pickups after galas, festivals, and nights out are a core service — your ride home is scheduled before you even go out." },
   { q: "Is there surge pricing during festivals like Mardi Gras?", a: "Never. Event transportation is flat-rate, confirmed at booking. We do recommend reserving early for Mardi Gras, Jazz Fest, and Essence Fest weekends." },
-  { q: "Can you take our group to a bachelor or bachelorette party night out?", a: "Yes — a stretch limousine or party-ready SUV keeps the whole group together for dinner, Bourbon Street or Frenchmen Street, and the ride home, with the vehicle reserved before the night starts." },
-  { q: "Do you offer transportation for quinceañeras, birthdays and graduations?", a: "Yes, all booked the same way as a prom or gala: a flat rate confirmed at booking, with decorated-vehicle and photo-stop options available on request." },
+  { q: "Can you take our group to a bachelor or bachelorette party night out?", a: "Yes. A stretch limousine or party-ready SUV keeps the whole group together for dinner, Bourbon Street or Frenchmen Street, and the ride home. The vehicle is reserved before the night starts." },
+  { q: "Do you offer transportation for quinceañeras, birthdays and graduations?", a: "Yes, and they are booked the same way as a prom or gala, with a flat rate confirmed at booking. Decorated-vehicle and photo-stop options are available on request." },
   { q: "Can you coordinate pickup for a large group across several hotels before an event?", a: "Yes. Tell us each pickup address and we'll sequence a Sprinter van route, or dispatch multiple vehicles, so everyone arrives together." },
 ], { slug: "events" });
 const eventsFaqSchema = buildFaqSchema(EVENTS_FAQS);
@@ -127,7 +127,7 @@ const EventsPage = () => {
             >
               <motion.img 
                 src="/images/stock/u-1492684223066.webp" 
-                alt="Special events limo service New Orleans" 
+                alt="Confetti falling over a concert crowd" 
                 className="rounded-2xl shadow-2xl shadow-amber-500/10 border border-amber-500/20"
                 whileHover={{ scale: 1.03 }}
                 transition={{ duration: 0.3 }}

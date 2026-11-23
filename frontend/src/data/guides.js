@@ -857,8 +857,8 @@ export const GUIDES = [
       <h2>Vehicle Types at MSY, and Who Each One Fits</h2>
       <ul>
         <li><strong>Luxury sedan</strong> (Mercedes-Benz E-Class, BMW 7 Series): one to three passengers, standard luggage, the default choice for solo business travelers and couples.</li>
-        <li><strong>Premium SUV</strong> (Lincoln Navigator, Chevrolet Suburban): families and small groups up to six, with real room for golf bags, car seats or beach luggage.</li>
-        <li><strong>Sprinter van</strong> (up to 14 passengers): wedding parties, conventions and corporate groups who need to arrive together rather than splitting across several vehicles.</li>
+        <li><strong>Premium SUV</strong> (Lincoln Navigator, Chevrolet Suburban): families and small groups, with the Navigator seating six and the Suburban five, plus real room for golf bags, car seats or beach luggage.</li>
+        <li><strong>Sprinter van</strong> (up to 13 passengers): wedding parties, conventions and corporate groups who need to arrive together rather than splitting across several vehicles.</li>
         <li><strong>Stretch limousine</strong>: celebrations — proms, anniversaries, bachelorette weekends — where the vehicle is part of the occasion.</li>
         <li><strong>Shared shuttle</strong>: budget travelers with flexible timing and no urgency about extra stops.</li>
         <li><strong>Rideshare</strong>: light, short, flexible trips without a hard deadline — see our full <a href="/uber-vs-limo-service">Uber vs. limo service breakdown</a> for the trip-by-trip version of this comparison.</li>
@@ -1372,7 +1372,7 @@ export const GUIDES = [
       <p>Unlike a taxi or rideshare, that quote doesn't change if your flight lands during a Friday evening rush, if LSU has a home game that weekend, or if the Baton Rouge interstate backs up near the I-10/I-12 merge. The number you're quoted is the number on your card afterward.</p>
 
       <h2>Vehicle Classes and What They Cost</h2>
-      <p>A Mercedes-Benz E-Class or similar business sedan is the most economical option for one or two travelers and their luggage. A Lincoln Navigator or Chevrolet Suburban SUV costs more but seats up to six with room for golf bags, sample cases or a family's luggage. A Mercedes Sprinter van is priced for groups of up to 13 — useful for an LSU game-day group, a wedding party, or a company sending a full team between the two cities on the same booking. A stretch limousine sits at the top of the range and is booked far less often for this particular route, mostly for celebrations rather than standard transfers.</p>
+      <p>A Mercedes-Benz E-Class or similar business sedan is the most economical option for one or two travelers and their luggage. A Lincoln Navigator or Chevrolet Suburban SUV costs more; the Navigator seats six and the Suburban five, both with room for golf bags, sample cases or a family's luggage. A Mercedes Sprinter van is priced for groups of up to 13 — useful for an LSU game-day group, a wedding party, or a company sending a full team between the two cities on the same booking. A stretch limousine sits at the top of the range and is booked far less often for this particular route, mostly for celebrations rather than standard transfers.</p>
       <p>Call <a href="tel:+18776091919">(877) 609-1919</a> or request a quote online with your exact pickup and drop-off addresses for the current flat rate in each class — we'd rather give you a real number than a wide range that doesn't tell you much.</p>
 
       <h2>How That Compares to a Taxi or Rideshare</h2>
@@ -2061,7 +2061,7 @@ export const GUIDES = [
       <p>Prom limo service is almost always priced hourly with a minimum booking window, rather than as a flat per-trip rate, because the vehicle is reserved for the whole evening — pickup, dinner stop, the dance itself, and often an after-party — not a single point-to-point ride. As a general 2026 benchmark, hourly rates run roughly $85–$115 for a luxury sedan, $115–$150 for an SUV, and a separately quoted rate for stretch limousines and Sprinter vans, which carry more demand on peak prom weekends. A three- or four-hour minimum is standard.</p>
 
       <h2>Vehicle Choice Changes the Per-Person Math Significantly</h2>
-      <p>A stretch limousine seating 8 and a Sprinter van seating up to 14 have different hourly rates, but the per-person cost often favors the larger vehicle once a group reaches a certain size — splitting a Sprinter van's rate across 12 students is frequently cheaper per person than splitting a smaller limousine's rate across 6. Before locking in a vehicle, do the actual per-person math for your specific group size rather than assuming the "prom vehicle" (a stretch limo) is automatically the most economical choice.</p>
+      <p>A stretch limousine seating 8 and a Sprinter van seating up to 13 have different hourly rates, but the per-person cost often favors the larger vehicle once a group reaches a certain size — splitting a Sprinter van's rate across 12 students is frequently cheaper per person than splitting a smaller limousine's rate across 6. Before locking in a vehicle, do the actual per-person math for your specific group size rather than assuming the "prom vehicle" (a stretch limo) is automatically the most economical choice.</p>
 
       <h2>What Changes the Total Beyond the Hourly Rate</h2>
       <ul>
@@ -2990,7 +2990,7 @@ export const GUIDES = [
       <p>Sedan and SUV bookings cancel free of charge up to 3 hours before pickup; Sprinter van bookings follow the 12-hour window. Call <a href="tel:+18776091919">(877) 609-1919</a> to start planning a family reunion or group trip, or <a href="/booking">request a quote online</a>.</p>
     `,
     faqs: [
-      { q: "How many people fit in one vehicle for a family reunion trip?", a: "Up to 14 in a Mercedes Sprinter van; larger groups are split across multiple vehicles traveling together." },
+      { q: "How many people fit in one vehicle for a family reunion trip?", a: "Up to 13 in a Mercedes Sprinter van; larger groups are split across multiple vehicles traveling together." },
       { q: "Can you coordinate pickups for family arriving on different flights?", a: "Yes. We stagger vehicles to match actual landing times rather than making everyone wait for the last arrival." },
       { q: "Do you work with one trip organizer instead of each family member separately?", a: "Yes, we prefer a single designated coordinator who confirms the itinerary and headcount, while everyone else simply shows up and rides." },
       { q: "How far ahead should a reunion or group trip be booked?", a: "Three to four weeks ahead is ideal, especially in spring and fall wedding season; shorter visits can sometimes be arranged with less notice." },

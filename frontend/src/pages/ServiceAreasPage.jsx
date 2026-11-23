@@ -34,7 +34,7 @@ const GROUPS = [
 ];
 
 const FAQS = [
-  { q: "What areas does MSY Limo Service cover?", a: "Louis Armstrong New Orleans International Airport (MSY), New Orleans and Jefferson Parish, the Northshore, Baton Rouge and the Gulf Coast, with long-distance transfers across Louisiana, Mississippi and beyond." },
+  { q: "What areas does MSY Limo Service cover?", a: "We cover Louis Armstrong New Orleans International Airport (MSY), New Orleans and Jefferson Parish, the Northshore, Baton Rouge and the Gulf Coast. Long-distance transfers run across Louisiana, Mississippi and beyond." },
   { q: "My town is not listed — can I still book?", a: "Almost certainly. The listed pages are the places we are asked about most, not the limit of where we drive. Send your addresses through the booking form or call (877) 609-1919." },
   { q: "Is the rate the same from every town?", a: "No — rates depend on distance and vehicle. Every trip is quoted as a flat rate before you book, and the rate is confirmed with you before your card is charged." },
   { q: "Do you track flights for MSY pickups?", a: "Yes. Every airport pickup is flight-tracked, and airport pickups include 45 minutes of complimentary waiting time on domestic arrivals and 60 minutes on international arrivals." },

@@ -116,7 +116,7 @@ const Footer = () => {
 
               {/* Social Media */}
               <div className="mt-8">
-                <h4 className="text-amber-400 font-bold mb-4 text-sm tracking-wider uppercase">Follow Us</h4>
+                <p className="text-amber-400 font-bold mb-4 text-sm tracking-wider uppercase" style={{ fontFamily: "var(--font-heading)" }}>Follow Us</p>
                 <div className="flex items-center gap-4">
                   <a 
                     href="https://www.instagram.com/msylimoservice?igsh=MWh4ZjMyanRjMmZlbA==" 
@@ -143,7 +143,7 @@ const Footer = () => {
 
             {/* Services */}
             <div>
-              <h4 className="text-amber-400 font-bold mb-6 text-sm tracking-wider uppercase">Services</h4>
+              <p className="text-amber-400 font-bold mb-6 text-sm tracking-wider uppercase" style={{ fontFamily: "var(--font-heading)" }}>Services</p>
               <ul className="space-y-3">
                 {services.map((service) => (
                   <li key={service.href}>
@@ -160,7 +160,7 @@ const Footer = () => {
 
             {/* Service Areas */}
             <div>
-              <h4 className="text-amber-400 font-bold mb-6 text-sm tracking-wider uppercase">Airport Routes</h4>
+              <p className="text-amber-400 font-bold mb-6 text-sm tracking-wider uppercase" style={{ fontFamily: "var(--font-heading)" }}>Airport Routes</p>
               <ul className="space-y-2">
                 {areas.map((area) => (
                   <li key={area.name}>
@@ -172,7 +172,7 @@ const Footer = () => {
 
             {/* Quick Links */}
             <div>
-              <h4 className="text-amber-400 font-bold mb-6 text-sm tracking-wider uppercase">Quick Links</h4>
+              <p className="text-amber-400 font-bold mb-6 text-sm tracking-wider uppercase" style={{ fontFamily: "var(--font-heading)" }}>Quick Links</p>
               <ul className="space-y-3">
                 {quickLinks.map((link) => (
                   <li key={link.name}>
@@ -187,7 +187,7 @@ const Footer = () => {
               </ul>
 
               {/* Airport */}
-              <h4 className="text-amber-400 font-bold mt-8 mb-4 text-sm tracking-wider uppercase">Airport</h4>
+              <p className="text-amber-400 font-bold mt-8 mb-4 text-sm tracking-wider uppercase" style={{ fontFamily: "var(--font-heading)" }}>Airport</p>
               <div className="flex flex-wrap gap-2">
                 <a 
                   href="https://flymsy.com" 
@@ -200,7 +200,7 @@ const Footer = () => {
               </div>
 
               {/* Useful Links */}
-              <h4 className="text-amber-400 font-bold mt-8 mb-4 text-sm tracking-wider uppercase">Useful Links</h4>
+              <p className="text-amber-400 font-bold mt-8 mb-4 text-sm tracking-wider uppercase" style={{ fontFamily: "var(--font-heading)" }}>Useful Links</p>
               <ul className="space-y-2">
                 <li>
                   <a href="https://www.neworleans.com" target="_blank" rel="noopener noreferrer" className="text-white/70 hover:text-amber-400 transition-colors text-sm">New Orleans Tourism</a>

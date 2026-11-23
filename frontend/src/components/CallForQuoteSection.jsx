@@ -14,8 +14,8 @@ const CallForQuoteSection = () => (
         Call for a Quote
       </h2>
       <p className="text-white/70 max-w-2xl mx-auto mb-8">
-        Every trip is a custom flat quote — no meters, no surge, no surprises at the curb.
-        Call or text and we'll price your ride in minutes.
+        No running meter and no surge pricing: your New Orleans ride gets one flat price before
+        it is booked. Call or text and we'll have it for you in minutes.
       </p>
 
       <motion.div

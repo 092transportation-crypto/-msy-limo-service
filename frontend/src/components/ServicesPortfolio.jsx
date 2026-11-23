@@ -2,6 +2,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { MapPin, Briefcase, Plane, Users, Clock, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
+import { imageAlt } from "@/lib/imageAlt";
 
 const services = [
   {
@@ -137,7 +138,7 @@ const ServicesPortfolio = () => {
               <div className="relative h-64 overflow-hidden">
                 <motion.img
                   src={services[activeService].image}
-                  alt={services[activeService].title}
+                  alt={imageAlt(services[activeService].image)}
                   className="w-full h-full object-cover"
                   initial={{ scale: 1.1 }}
                   animate={{ scale: 1 }}

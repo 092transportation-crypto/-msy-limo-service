@@ -10,14 +10,14 @@ import PageFaq from "@/components/PageFaq";
 import { ensureFiveFaqs } from "@/lib/faqExtras";
 
 const HOURLY_FAQS = ensureFiveFaqs([
-  { q: "What is the minimum booking for hourly charter?", a: "Hourly charters start at a 3-hour minimum with a dedicated chauffeur and unlimited stops within our service area." },
-  { q: "What are hourly charters used for?", a: "Plantation and city tours, shopping days, multi-stop business schedules, medical appointments, and any itinerary where you want the vehicle to stay with you." },
-  { q: "Can I change the itinerary during the charter?", a: "Yes — your chauffeur is at your disposal for the booked time, and route changes on the fly are part of the service." },
+  { q: "What is the minimum booking for hourly charter?", a: "Hourly charters start at a 3-hour minimum. You get a dedicated chauffeur and unlimited stops within our service area." },
+  { q: "What are hourly charters used for?", a: "Clients book them for plantation and city tours, shopping days, multi-stop business schedules and medical appointments. They suit any itinerary where you want the vehicle to stay with you." },
+  { q: "Can I change the itinerary during the charter?", a: "Yes. Your chauffeur is at your disposal for the booked time, and route changes on the fly are part of the service." },
   { q: "Which vehicles are available by the hour?", a: "Every vehicle in our fleet: executive sedans, Lincoln Navigator SUVs, Mercedes Sprinter vans, and stretch limousines. Call (877) 609-1919 for hourly rates." },
   { q: "How much does hourly charter cost?", a: "Roughly $85–$115 per hour for a luxury sedan and $115–$150 per hour for a premium SUV as a 2026 benchmark, with Sprinter vans and limousines quoted individually by date. See our limo rental cost guide for the full breakdown." },
   { q: "Is hourly charter cheaper than booking several separate rides?", a: "Usually, once your day includes two or more stops. For a single trip with no detours, point-to-point pricing is typically the better value instead." },
   { q: "Can we book hourly charter for a birthday, bachelorette party or night out?", a: "Yes — this is one of the most common hourly bookings. One chauffeur and vehicle stay with your group from the first stop to the last." },
-  { q: "Do you offer hourly charter for out-of-town day trips?", a: "Yes, including River Road plantation tours, Northshore day trips and swamp tours — often a better value than renting a car for a single day." },
+  { q: "Do you offer hourly charter for out-of-town day trips?", a: "Yes, including River Road plantation tours, Northshore day trips and swamp tours. It is often a better value than renting a car for a single day." },
 ], { slug: "hourly" });
 const hourlyFaqSchema = buildFaqSchema(HOURLY_FAQS);
 
@@ -128,7 +128,7 @@ const HourlyPage = () => {
             >
               <motion.img 
                 src="/images/stock/u-1739789750796.webp" 
-                alt="Hourly chauffeur service New Orleans" 
+                alt="Close-up of a black convertible with its side mirror" 
                 className="rounded-2xl shadow-2xl shadow-amber-500/10 border border-amber-500/20"
                 whileHover={{ scale: 1.03 }}
                 transition={{ duration: 0.3 }}

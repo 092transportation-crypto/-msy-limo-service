@@ -16,12 +16,12 @@ const AboutSection = () => {
           >
             <img
               src="/images/stock/u-1687634365981.webp"
-              alt="Luxury black SUV limousine"
+              alt="Black luxury SUV parked at night outside a building entrance"
               className="w-full h-64 object-cover rounded-lg"
             />
             <img
               src="/images/stock/u-1739789750796.webp"
-              alt="MSY Limo professional chauffeur service New Orleans service"
+              alt="Close-up of a black convertible with its side mirror"
               className="w-full h-64 object-cover rounded-lg mt-8"
             />
           </motion.div>

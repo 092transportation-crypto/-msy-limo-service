@@ -22,8 +22,8 @@ const VEHICLES = [
   { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" },
   { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" },
   { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" },
-  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with extra luggage" },
-  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" },
+  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with extra luggage" },
+  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" },
   { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" },
 ];
 const vehicles = () => VEHICLES.map((v) => ({ ...v }));
@@ -386,7 +386,7 @@ export const MARYLAND_BATCH12 = [
       { label: "Dispatch", value: "24 / 7" },
     ],
     intro: [
-      "A New Orleans bachelor party weekend usually means moving a group of eight to fourteen guys between a hotel, dinner, Bourbon Street, a casino and whatever bar someone insists is 'just one more stop' — all after most of the group has had a few drinks. MSY Limo Service runs the whole night as one reserved vehicle with one professional chauffeur, so nobody is driving, nobody is splitting up into separate rideshares, and nobody gets left behind at 1 a.m.",
+      "A New Orleans bachelor party weekend usually means moving a group of eight to thirteen guys between a hotel, dinner, Bourbon Street, a casino and whatever bar someone insists is 'just one more stop' — all after most of the group has had a few drinks. MSY Limo Service runs the whole night as one reserved vehicle with one professional chauffeur, so nobody is driving, nobody is splitting up into separate rideshares, and nobody gets left behind at 1 a.m.",
       "We book bachelor party nights as hourly, as-directed charter: you tell us the stops in roughly the order you want them, and the chauffeur adjusts in real time when plans change mid-evening, which they usually do.",
       "A Mercedes Sprinter van or executive shuttle keeps a full group together for the whole night; a stretch limousine or Lincoln Navigator works well for a smaller crew that wants a louder entrance.",
     ],
@@ -422,15 +422,15 @@ export const MARYLAND_BATCH12 = [
       },
     ],
     vehicles: [
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "larger bachelor party groups" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "larger bachelor party groups" },
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "a classic bachelor party entrance" },
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "smaller groups and narrow-street venues" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "groups with golf clubs or gear" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "groups with golf clubs or gear" },
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "a quieter arrival before the night gets loud" },
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "a smaller pair or trio" },
     ],
     faqs: [
-      { q: "How many guys fit in a Sprinter van for a bachelor party?", a: "Up to 14, which covers most bachelor party groups in a single vehicle." },
+      { q: "How many guys fit in a Sprinter van for a bachelor party?", a: "Up to 13, which covers most bachelor party groups in a single vehicle." },
       { q: "Can the itinerary change during the night?", a: "Yes. Hourly, as-directed charter means the chauffeur adjusts stop order and timing as the group decides in the moment." },
       { q: "Is there a minimum hourly booking?", a: "Typically a three-hour minimum for hourly, as-directed charter." },
       { q: "Can you pick up from an Airbnb or hotel outside the French Quarter?", a: "Yes, we serve pickups and drop-offs throughout the New Orleans metro area, not just downtown hotels." },
@@ -498,8 +498,8 @@ export const MARYLAND_BATCH12 = [
     ],
     vehicles: [
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "larger dogs and crates alongside luggage" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "multiple pets or a large crate" },
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "pet relocations with extra belongings" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "multiple pets or a large crate" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "pet relocations with extra belongings" },
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "a small pet in a carrier" },
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "a single small, well-behaved pet" },
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "not recommended for pet trips" },
@@ -643,8 +643,8 @@ export const MARYLAND_BATCH12 = [
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "a discreet VIP arrival" },
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "a single owner or executive" },
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "owners traveling with a small party" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "guests with luggage from a private flight" },
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "flight crew or a larger traveling party" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "guests with luggage from a private flight" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "flight crew or a larger traveling party" },
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "not typically used for FBO transfers" },
     ],
     faqs: [
@@ -716,8 +716,8 @@ export const MARYLAND_BATCH12 = [
     ],
     vehicles: [
       { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "a foursome with clubs" },
-      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "a foursome with extra gear" },
-      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "a full corporate golf outing" },
+      { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "a foursome with extra gear" },
+      { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "a full corporate golf outing" },
       { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "a pair of golfers without bags" },
       { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "executives heading to a client round" },
       { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "not typically used for golf transfers" },

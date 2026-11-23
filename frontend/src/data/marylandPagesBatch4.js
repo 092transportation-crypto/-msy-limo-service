@@ -5,8 +5,8 @@ const VEHICLES = [
   { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" },
   { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" },
   { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" },
-  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with beach or golf luggage" },
-  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" },
+  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with beach or golf luggage" },
+  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" },
   { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" },
 ];
 
@@ -229,7 +229,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Choosing the right vehicle",
         paragraphs: [
-          "A sedan suits one or two travelers with normal luggage. A Navigator or Suburban seats up to six and swallows golf bags, strollers and cruise luggage. For a group of up to fourteen, a Sprinter van keeps everyone on one vehicle and one flat rate. If you are unsure, tell dispatch how many people and bags are traveling and we will recommend the class that fits.",
+          "A sedan suits one or two travelers with normal luggage. A Navigator seats up to six, a Suburban five, and either one swallows golf bags, strollers and cruise luggage. For a group of up to thirteen, a Sprinter van keeps everyone on one vehicle and one flat rate. If you are unsure, tell dispatch how many people and bags are traveling and we will recommend the class that fits.",
         ],
       },
     ],
@@ -306,7 +306,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Families, groups and cruise passengers",
         paragraphs: [
-          "A family with a stroller and four suitcases fits comfortably in a Lincoln Navigator or Chevrolet Suburban, and child car seats are available on request. Groups of up to fourteen ride together in a Mercedes Sprinter van. Many cruise passengers stay a night downtown before sailing, and we can book the airport-to-hotel and hotel-to-terminal transfers together so both are confirmed in advance.",
+          "A family with a stroller and four suitcases fits comfortably in a Lincoln Navigator or Chevrolet Suburban, and child car seats are available on request. Groups of up to thirteen ride together in a Mercedes Sprinter van. Many cruise passengers stay a night downtown before sailing, and we can book the airport-to-hotel and hotel-to-terminal transfers together so both are confirmed in advance.",
         ],
       },
     ],
@@ -529,7 +529,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Chauffeur service for the wedding party and guests",
         paragraphs: [
-          "A Mercedes Sprinter van carries up to fourteen, which means the whole bridal party, the dresses and the photographer travel together and arrive at the same time. For guests, we run a shuttle loop between the hotel and the venue on a schedule you set, then a return loop at the end of the night so nobody is searching for a ride outside a Garden District house at midnight.",
+          "A Mercedes Sprinter van carries up to thirteen, which means the whole bridal party, the dresses and the photographer travel together and arrive at the same time. For guests, we run a shuttle loop between the hotel and the venue on a schedule you set, then a return loop at the end of the night so nobody is searching for a ride outside a Garden District house at midnight.",
           "Out-of-town family arriving at MSY can be met inside baggage claim with a name sign and taken straight to the hotel, with flight tracking and complimentary wait time on every arrival.",
         ],
       },
@@ -664,7 +664,7 @@ export const MARYLAND_BATCH4 = [
     highlights: [
       "Reserved vehicle and chauffeur, confirmed the moment you book",
       "Flat rate or hourly pricing with no surge on event weekends",
-      "Sedans, SUVs and Sprinter vans for one passenger or fourteen",
+      "Sedans, SUVs and Sprinter vans for one passenger or thirteen",
       "MSY transfers with flight tracking and complimentary wait time",
       "Chauffeurs who know French Quarter access and parade-day detours",
       "Sedans and SUVs cancel free up to 3 hours before pickup",
@@ -734,7 +734,7 @@ export const MARYLAND_BATCH4 = [
     ],
     intro: [
       "Prom night in greater New Orleans usually involves a photo stop, a dinner, the dance itself and a group of friends who want to arrive together. MSY Limo Service provides prom limo service that parents can sign off on: a licensed, background-checked chauffeur, a commercially insured vehicle, a fixed itinerary and a price confirmed before the night.",
-      "The stretch limousine seats eight and is the classic choice. For a bigger group, the Mercedes Sprinter van carries up to fourteen and keeps everyone together with room for dresses. Bookings are hourly, so the vehicle stays with the group from the first pickup to the last drop-off.",
+      "The stretch limousine seats eight and is the classic choice. For a bigger group, the Mercedes Sprinter van carries up to thirteen and keeps everyone together with room for dresses. Bookings are hourly, so the vehicle stays with the group from the first pickup to the last drop-off.",
       "We serve schools across Orleans, Jefferson and St. Tammany parishes, and venues from the CBD hotels to the Northshore.",
     ],
     highlights: [
@@ -765,7 +765,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Choosing between a limo and a Sprinter",
         paragraphs: [
-          "The stretch limousine is the photograph everyone wants and it seats eight. Above that, the Mercedes Sprinter van is the practical answer: fourteen seats, standing headroom for getting in and out in formal wear, and space for bags. Two couples who want something more understated can book a Lincoln Navigator or a BMW 7 Series with the same chauffeur standard.",
+          "The stretch limousine is the photograph everyone wants and it seats eight. Above that, the Mercedes Sprinter van is the practical answer: thirteen seats, standing headroom for getting in and out in formal wear, and space for bags. Two couples who want something more understated can book a Lincoln Navigator or a BMW 7 Series with the same chauffeur standard.",
         ],
       },
       {
@@ -778,7 +778,7 @@ export const MARYLAND_BATCH4 = [
     vehicles: vehicles(),
     faqs: [
       { q: "How much does a prom limo cost in New Orleans?", a: "Prom bookings are hourly and priced by vehicle, confirmed before the night. Call (877) 609-1919 with your date, the number of passengers and the stops for an exact quote." },
-      { q: "How many people fit in the limousine?", a: "The stretch limousine seats eight. The Mercedes Sprinter van seats fourteen and is the better choice for a larger group in formal wear." },
+      { q: "How many people fit in the limousine?", a: "The stretch limousine seats eight. The Mercedes Sprinter van seats thirteen and is the better choice for a larger group in formal wear." },
       { q: "Can parents set the itinerary?", a: "Yes. A parent or guardian books, confirms the stops and the drop-off order, and is the contact for any change during the evening." },
       { q: "Are the chauffeurs vetted?", a: "Yes. All chauffeurs are licensed and background-checked, and every vehicle is commercially insured." },
       { q: "Do you serve Northshore and Westbank schools?", a: "Yes. We pick up across Orleans, Jefferson and St. Tammany parishes, including Mandeville, Covington, Slidell, Gretna and Belle Chasse." },
@@ -802,19 +802,19 @@ export const MARYLAND_BATCH4 = [
     badge: "New Orleans Group Nights",
     h1: "New Orleans Party Bus Transportation",
     metaTitle: "New Orleans Party Bus Transportation | MSY Limo Service",
-    metaDescription: "Party-style group transportation in New Orleans: a chauffeured Mercedes Sprinter for up to 14. Call (877) 609-1919.",
+    metaDescription: "Party-style group transportation in New Orleans: a chauffeured Mercedes Sprinter for up to 13. Call (877) 609-1919.",
     stats: [
-      { label: "Party vehicle", value: "Mercedes Sprinter · up to 14" },
+      { label: "Party vehicle", value: "Mercedes Sprinter · up to 13" },
       { label: "Larger groups", value: "Party bus on request, subject to availability" },
       { label: "Pricing", value: "Hourly, confirmed at booking" },
     ],
     intro: [
-      "For a group night out in New Orleans, the question is how to keep everyone together between the hotel, dinner, Frenchmen Street and the Quarter without a convoy of rideshares. MSY Limo Service answers it with the Mercedes Sprinter van, a chauffeured vehicle for up to fourteen that works as the party-style ride for bachelor and bachelorette weekends, birthdays, game days and crawfish-boil season.",
+      "For a group night out in New Orleans, the question is how to keep everyone together between the hotel, dinner, Frenchmen Street and the Quarter without a convoy of rideshares. MSY Limo Service answers it with the Mercedes Sprinter van, a chauffeured vehicle for up to thirteen that works as the party-style ride for bachelor and bachelorette weekends, birthdays, game days and crawfish-boil season.",
       "For larger groups, a full-size party bus can be arranged on request, subject to availability. Tell dispatch the date, the headcount and the plan, and we will confirm what is available and the price before anything is reserved.",
       "Every booking is hourly, so the vehicle and the chauffeur stay with the group and the price is agreed before the night begins.",
     ],
     highlights: [
-      "Mercedes Sprinter van for up to 14 with standing headroom and luggage space",
+      "Mercedes Sprinter van for up to 13 with standing headroom and luggage space",
       "Larger party bus arranged on request, subject to availability",
       "Licensed, background-checked chauffeur who stays with the vehicle all night",
       "Multiple stops across the Quarter, the Marigny, Uptown and Metairie",
@@ -834,14 +834,14 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Why the Sprinter is the party vehicle for New Orleans",
         paragraphs: [
-          "Full-size party buses struggle in the French Quarter and on the narrower Uptown streets, and many blocks close to vehicles at night. The Mercedes Sprinter is tall enough to stand up in, holds fourteen people and their bags, and still fits down Decatur Street and Frenchmen. The chauffeur drops the group as close to the door as the street permits and waits on a legal block a short walk away, so the ride is there when the band finishes.",
+          "Full-size party buses struggle in the French Quarter and on the narrower Uptown streets, and many blocks close to vehicles at night. The Mercedes Sprinter is tall enough to stand up in, holds thirteen people and their bags, and still fits down Decatur Street and Frenchmen. The chauffeur drops the group as close to the door as the street permits and waits on a legal block a short walk away, so the ride is there when the band finishes.",
           "It is also comfortable for the parts of the night that are not a party: the ride back to a hotel in Metairie or across the Causeway when everyone is done.",
         ],
       },
       {
         h2: "When you need a bigger party bus",
         paragraphs: [
-          "For groups beyond fourteen, or for anyone who wants the full party bus experience, we can arrange a larger vehicle on request. Availability varies by date, and the busiest weekends fill early, so give dispatch as much notice as possible. Alternatively, two Sprinters travel in convoy and split the group without anyone being left behind, which is the option most large parties end up choosing for the Quarter.",
+          "For groups beyond thirteen, or for anyone who wants the full party bus experience, we can arrange a larger vehicle on request. Availability varies by date, and the busiest weekends fill early, so give dispatch as much notice as possible. Alternatively, two Sprinters travel in convoy and split the group without anyone being left behind, which is the option most large parties end up choosing for the Quarter.",
         ],
       },
       {
@@ -853,7 +853,7 @@ export const MARYLAND_BATCH4 = [
     ],
     vehicles: vehicles(),
     faqs: [
-      { q: "Do you have an actual party bus?", a: "Our party-style vehicle is the Mercedes Sprinter van for up to 14. A larger party bus can be arranged on request, subject to availability. Call (877) 609-1919 with your date and headcount and we will confirm options and the price." },
+      { q: "Do you have an actual party bus?", a: "Our party-style vehicle is the Mercedes Sprinter van for up to 13. A larger party bus can be arranged on request, subject to availability. Call (877) 609-1919 with your date and headcount and we will confirm options and the price." },
       { q: "How is party bus transportation priced?", a: "Hourly, by vehicle, with the price confirmed before you book. There is no surge on event weekends." },
       { q: "Can we drink on board?", a: "It depends on the vehicle and the booking. Ask when you reserve and dispatch will explain what is permitted." },
       { q: "Can the Sprinter get into the French Quarter?", a: "Yes, on the streets that are open to vehicles. The chauffeur drops at the nearest accessible corner to pedestrian-only blocks and sets a pickup point for the return." },
@@ -911,7 +911,7 @@ export const MARYLAND_BATCH4 = [
       {
         h2: "Embarkation day: airport or hotel to the ship",
         paragraphs: [
-          "Tell us your cruise line and the terminal on your documents, and the chauffeur will use the matching entrance on Erato Street or Julia Street. A Lincoln Navigator or Chevrolet Suburban carries a family and a week of luggage; a Mercedes Sprinter van takes a group of up to fourteen with their bags on one flat rate. For arrivals at MSY the chauffeur tracks the flight and meets you at the commercial pickup area or inside baggage claim with meet and greet.",
+          "Tell us your cruise line and the terminal on your documents, and the chauffeur will use the matching entrance on Erato Street or Julia Street. A Lincoln Navigator or Chevrolet Suburban carries a family and a week of luggage; a Mercedes Sprinter van takes a group of up to thirteen with their bags on one flat rate. For arrivals at MSY the chauffeur tracks the flight and meets you at the commercial pickup area or inside baggage claim with meet and greet.",
         ],
       },
       {
@@ -933,7 +933,7 @@ export const MARYLAND_BATCH4 = [
       { q: "Which terminal will you drop us at?", a: "The one named on your cruise documents, whether the Erato Street or Julia Street terminal. Tell us the cruise line when you book and the chauffeur will use the right entrance." },
       { q: "How long is the drive from the airport to the port?", a: "Usually 25 to 35 minutes, longer during a major convention or a Superdome event when Convention Center Boulevard is busy." },
       { q: "What time should we be picked up on disembarkation day?", a: "It depends on your walk-off group and your flight. Give us both when you book and dispatch will recommend a pickup time with margin for the terminal and the drive." },
-      { q: "Can you fit six people and their luggage?", a: "Yes. The Navigator and Suburban seat six with luggage, and the Sprinter van takes up to fourteen with bags." },
+      { q: "Can you fit six people and their luggage?", a: "Yes. The Navigator seats six with luggage and the Suburban five, and the Sprinter van takes up to thirteen with bags." },
     ],
     related: [
       { label: "Cruise Transportation", to: "/services/cruise-transportation" },
@@ -987,7 +987,7 @@ export const MARYLAND_BATCH4 = [
         h2: "How pickups work near a pedestrian street",
         paragraphs: [
           "Bourbon Street's pedestrian hours vary by day and season, and on festival and game nights the closures spread to neighboring blocks. Before you leave the vehicle the chauffeur will name a corner, usually on Royal, Dauphine or a cross street closer to Canal, that will still be reachable when you are ready. Text when you are five minutes away and the car will be there. On an hourly booking the chauffeur stays within a few blocks; on a flat-rate return we send the vehicle to that corner at the time you set.",
-          "Groups in a Sprinter van should choose a corner with room to load fourteen people, and the chauffeur will suggest one.",
+          "Groups in a Sprinter van should choose a corner with room to load thirteen people, and the chauffeur will suggest one.",
         ],
       },
       {
@@ -1222,7 +1222,7 @@ export const MARYLAND_BATCH4 = [
       { q: "How much is a car from Uptown to MSY?", a: "A flat rate based on your address and vehicle class, confirmed before you book. Call (877) 609-1919 or reserve online for an exact quote." },
       { q: "Do you pick up at Tulane and Loyola?", a: "Yes. Tell us the building or the campus entrance and the chauffeur will be there. Hourly service works well for campus visits with several stops." },
       { q: "What about parade days on St. Charles Avenue?", a: "We check the parade schedule for your date and plan the pickup point and route around closures so you are not stuck behind a barricade." },
-      { q: "Can you handle a graduation group?", a: "Yes. A Sprinter van seats up to fourteen so the whole family travels together to the ceremony and the dinner afterward." },
+      { q: "Can you handle a graduation group?", a: "Yes. A Sprinter van seats up to thirteen so the whole family travels together to the ceremony and the dinner afterward." },
       { q: "What is the cancellation policy?", a: "Sedans and SUVs can be cancelled free up to 3 hours before pickup. Sprinter vans, limousines and special-event bookings need 12 hours." },
     ],
     related: [

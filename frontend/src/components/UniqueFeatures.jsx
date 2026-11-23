@@ -7,7 +7,7 @@ const UniqueFeatures = () => {
     {
       icon: Plane,
       title: "Real-Time Flight Tracking",
-      description: "We monitor your flight status and adjust pickup times automatically. No extra charge for delays.",
+      description: "Dispatch follows your flight into Louis Armstrong New Orleans International, so an early or late landing just moves your pickup. Delays never add to the fare.",
       highlight: "FREE",
       color: "from-amber-400 to-yellow-300",
       link: "/services/airport-transportation"
@@ -15,7 +15,7 @@ const UniqueFeatures = () => {
     {
       icon: Shield,
       title: "Licensed & Insured",
-      description: "All chauffeurs are professionally licensed with comprehensive insurance coverage.",
+      description: "Every chauffeur is licensed and every car is commercially insured, whether the trip ends in Kenner or the French Quarter.",
       highlight: "100% SAFE",
       color: "from-green-400 to-emerald-300",
       link: "/about"
@@ -23,7 +23,7 @@ const UniqueFeatures = () => {
     {
       icon: Clock,
       title: "45-Min Complimentary Wait",
-      description: "For airport pickups, enjoy 45 minutes of complimentary wait time for domestic flights and 60 minutes for international arrivals.",
+      description: "Landing at MSY? Domestic arrivals get 45 free minutes and international arrivals get 60, so baggage claim never feels like a race.",
       highlight: "INCLUDED",
       color: "from-amber-400 to-yellow-300",
       link: "/services/airport-transportation"
@@ -47,7 +47,7 @@ const UniqueFeatures = () => {
     {
       icon: CreditCard,
       title: "Transparent Pricing",
-      description: "All-inclusive rates with no hidden fees. Pay securely online or in-vehicle.",
+      description: "All-inclusive rates with no hidden fees. Your card is charged once your reservation and rate are confirmed.",
       highlight: "NO SURPRISES",
       color: "from-amber-400 to-yellow-300",
       link: "/contact"
@@ -71,7 +71,7 @@ const UniqueFeatures = () => {
     {
       icon: Award,
       title: "White-Glove Service",
-      description: "Licensed & Insured Louisiana Carrier. Professional excellence is our standard on every ride.",
+      description: "A Licensed & Insured Louisiana Carrier that treats a CBD hotel run with the same care as a wedding day.",
       highlight: "LA CARRIER",
       color: "from-yellow-400 to-amber-300",
       link: "/about"

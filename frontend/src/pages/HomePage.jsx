@@ -15,6 +15,7 @@ import FAQSection, { faqData } from "@/components/FAQSection";
 import ContactSection from "@/components/ContactSection";
 import Footer from "@/components/Footer";
 import SEO, { buildFaqSchema } from "@/components/SEO";
+import { LOCAL_BUSINESS_SCHEMA } from "@/lib/localBusinessSchema";
 
 const homeFaqSchema = buildFaqSchema(
   faqData.map(({ question, answer }) => ({ q: question, a: answer }))
@@ -38,36 +39,8 @@ const HomePage = () => {
         title="MSY Airport Car Service & New Orleans Limo | No Surge"
         description="Never pay surge again: MSY airport car service & New Orleans limo with flat rates, flight tracking & 24/7 dispatch. Licensed & insured. (877) 609-1919."
         path="/"
-        schema={[homeFaqSchema]}
+        schema={[LOCAL_BUSINESS_SCHEMA, homeFaqSchema]}
       />
-      {/* Schema.org structured data for SEO */}
-      <script type="application/ld+json">
-        {JSON.stringify({
-          "@context": "https://schema.org",
-          "@type": "LocalBusiness",
-          "name": "MSY Limo Service",
-          "image": "https://msylimoservice.com/images/msy-logo.png",
-          "telephone": "+1-877-609-1919",
-          "email": "info@msylimoservice.com",
-          "url": "https://msylimoservice.com",
-          "address": {
-            "@type": "PostalAddress",
-            "streetAddress": "9836 Lyon Ave",
-            "addressLocality": "Laurel",
-            "addressRegion": "MD",
-            "postalCode": "20723",
-            "addressCountry": "US"
-          },
-          "areaServed": ["New Orleans", "Kenner", "Metairie", "Gretna", "Greater New Orleans Area", "Louisiana"],
-          "priceRange": "$$",
-          "openingHoursSpecification": {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-            "opens": "00:00",
-            "closes": "23:59"
-          }
-        })}
-      </script>
 
       <Navigation />
       

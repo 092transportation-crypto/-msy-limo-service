@@ -4,8 +4,8 @@ const VEHICLES = [
   { name: "Mercedes-Benz E-Class", cls: "Business sedan", seats: 3, best: "solo executives and couples" },
   { name: "BMW 7 Series", cls: "First-class sedan", seats: 3, best: "VIP and executive travel" },
   { name: "Lincoln Navigator", cls: "Premium SUV", seats: 6, best: "families and small groups with luggage" },
-  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 6, best: "airport runs with beach or golf luggage" },
-  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 14, best: "wedding parties, corporate teams and groups" },
+  { name: "Chevrolet Suburban", cls: "Luxury SUV", seats: 5, best: "airport runs with beach or golf luggage" },
+  { name: "Mercedes Sprinter van", cls: "Executive van", seats: 13, best: "wedding parties, corporate teams and groups" },
   { name: "Stretch limousine", cls: "Limousine", seats: 8, best: "proms, weddings and celebrations" },
 ];
 
@@ -213,7 +213,7 @@ export const MARYLAND_BATCH3 = [
     faqs: [
       { q: "How long does it take to get from Slidell to MSY?", a: "Plan on 35 to 45 minutes in normal conditions and longer at rush hour or when there is an incident on the Twin Span or in New Orleans East. We build that into your pickup time." },
       { q: "How is a Slidell airport transfer priced?", a: "As a flat rate by vehicle type and address, confirmed before you book. Call (877) 609-1919 or use the online booking form for a quote." },
-      { q: "Can you take a group from Slidell to the Gulf Coast?", a: "Yes. Biloxi and the other Mississippi coast cities are a direct run east on I-10. SUVs seat six and Sprinter vans handle larger groups." },
+      { q: "Can you take a group from Slidell to the Gulf Coast?", a: "Yes. Biloxi and the other Mississippi coast cities are a direct run east on I-10. A Lincoln Navigator seats six and Sprinter vans handle larger groups." },
       { q: "Do you pick up at night or very early?", a: "Yes. Dispatch is staffed 24/7 and overnight pickups in Slidell are routine for early departures and late arrivals." },
       { q: "What if I need to cancel?", a: "Sedans and SUVs can be cancelled without charge up to 3 hours before pickup. Sprinter vans, limousines and special-event reservations require 12 hours." },
     ],
@@ -426,7 +426,7 @@ export const MARYLAND_BATCH3 = [
       { q: "Why fly from MSY instead of Baton Rouge Metropolitan Airport?", a: "Many travelers choose MSY for more nonstop destinations and airline choice. We serve both: we transfer passengers between Baton Rouge and MSY and also pick up at BTR." },
       { q: "How long is the drive from Baton Rouge to MSY?", a: "About 80 to 95 minutes depending on traffic, and more if you are leaving central Baton Rouge at peak hours. We set your pickup time from your flight." },
       { q: "What does a Baton Rouge to MSY transfer cost?", a: "It is a flat rate based on the vehicle and your address, confirmed before you book, with no surge pricing. Call (877) 609-1919 for a quote." },
-      { q: "Can you take a group to an LSU game?", a: "Yes. SUVs seat six, stretch limousines seat eight and Sprinter vans carry larger groups. Hourly bookings keep the vehicle with you for the day." },
+      { q: "Can you take a group to an LSU game?", a: "Yes. A Lincoln Navigator seats six, stretch limousines seat eight and Sprinter vans carry larger groups. Hourly bookings keep the vehicle with you for the day." },
       { q: "Can I cancel a long-distance reservation?", a: "Yes. Sedans and SUVs can be cancelled free up to 3 hours before pickup; Sprinter vans, limousines and special events need 12 hours." },
     ],
     related: [
@@ -1094,7 +1094,7 @@ export const MARYLAND_BATCH3 = [
       { q: "How much is a car to the casino?", a: "Transfers are flat rates by vehicle and pickup address, and waiting or multi-stop service is hourly. The price is confirmed before you book. Call (877) 609-1919." },
       { q: "Can you pick us up at three in the morning?", a: "Yes. Dispatch is staffed 24/7. Book the return in advance or reserve hourly so the chauffeur is already on site." },
       { q: "Do you pick up at MSY for casino hotel guests?", a: "Yes. We track your flight and include 45 minutes of complimentary wait on domestic arrivals and 60 on international." },
-      { q: "Can a group ride together?", a: "Yes. SUVs seat six, stretch limousines seat eight and Sprinter vans take larger parties. Several vehicles can be coordinated under one reservation." },
+      { q: "Can a group ride together?", a: "Yes. A Lincoln Navigator seats six, stretch limousines seat eight and Sprinter vans take larger parties. Several vehicles can be coordinated under one reservation." },
     ],
     related: [
       { label: "MSY to New Orleans Downtown", to: "/msy-to-new-orleans-downtown" },
@@ -1329,7 +1329,7 @@ export const MARYLAND_BATCH3 = [
     vehicles: vehicles(),
     faqs: [
       { q: "How much does bachelorette party transportation cost?", a: "Airport transfers are flat rates and party nights are hourly. We quote the whole weekend up front so it can be divided among the group. Call (877) 609-1919." },
-      { q: "Which vehicle should we choose?", a: "SUVs seat six and stretch limousines seat eight. For larger groups, or for day trips with bags, a Mercedes Sprinter van is the most comfortable option." },
+      { q: "Which vehicle should we choose?", a: "A Lincoln Navigator seats six and stretch limousines seat eight. For larger groups, or for day trips with bags, a Mercedes Sprinter van is the most comfortable option." },
       { q: "Can you drop us on Bourbon Street?", a: "Bourbon Street is closed to vehicles at night, so we drop at the closest open corner and set a clear pickup point nearby." },
       { q: "Do you also handle bachelor parties?", a: "Yes. The same service applies, including casino nights, Saints games, fishing charter transfers and golf outings." },
       { q: "What if the group's plans change?", a: "Dispatch can adjust times and stops 24/7. Sprinter van, limousine and special-event reservations can be cancelled free of charge up to 12 hours before pickup." },

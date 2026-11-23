@@ -10,21 +10,21 @@ import PageFaq from "@/components/PageFaq";
 import { ensureFiveFaqs } from "@/lib/faqExtras";
 
 const FLEET_FAQS = ensureFiveFaqs([
-  { q: "What vehicles are in the MSY Limo fleet?", a: "Mercedes-Benz E-Class, BMW 7 Series and Mercedes S-Class sedans, Lincoln Nautilus, Chevrolet Suburban and Lincoln Navigator SUVs, plus Mercedes Sprinter shuttles, executive vans and limos seating up to 13 passengers — all late-model and meticulously maintained." },
-  { q: "Which vehicle is best for an MSY airport transfer?", a: "Sedans suit 1–3 travelers with standard luggage; the Nautilus, Suburban and Navigator fit families and extra bags; the Sprinters handle groups up to 13. We'll recommend the right class when you book." },
-  { q: "Do all vehicles include amenities?", a: "Yes — leather interiors, climate control, bottled water, phone charging, and Wi-Fi on equipped vehicles, with a professional chauffeur on every trip." },
+  { q: "What vehicles are in the MSY Limo fleet?", a: "The sedans are the Mercedes-Benz E-Class, BMW 7 Series and Mercedes S-Class, and the SUVs are the Lincoln Nautilus, Chevrolet Suburban and Lincoln Navigator. For groups there are Mercedes Sprinter shuttles, executive vans and limos seating up to 13 passengers. Every vehicle is late-model and meticulously maintained." },
+  { q: "Which vehicle is best for an MSY airport transfer?", a: "Sedans suit 1–3 travelers with standard luggage. The Nautilus, Suburban and Navigator fit families and extra bags, and the Sprinters handle groups up to 13. We'll recommend the right class when you book." },
+  { q: "Do all vehicles include amenities?", a: "Yes. Every vehicle has a leather interior, climate control, bottled water and phone charging, and Wi-Fi is available on equipped vehicles. A professional chauffeur drives every trip." },
   { q: "Are the vehicles commercially insured?", a: "Yes. MSY Limo Service is a Licensed & Insured Louisiana Carrier — every vehicle carries commercial livery insurance and is driven by a background-checked chauffeur." },
 ], { slug: "fleet" });
 const fleetFaqSchema = buildFaqSchema(FLEET_FAQS);
 
 const fleet = [
-  { id: 1, name: "Mercedes-Benz E-Class 2023+ or similar", image: "/images/mercedes-e-class.webp", passengers: 3, luggage: 2, category: "Business Sedan", desc: "Elegant business sedan for airport transfers and corporate travel.", features: ["Leather Interior", "WiFi", "Climate Control", "Professional"] },
-  { id: 2, name: "BMW 7 Series / Mercedes S-Class 2023+ or similar", image: "/images/bmw-7-series.webp", passengers: 3, luggage: 2, category: "First Class Sedan", desc: "The pinnacle of luxury sedans for VIP travel.", features: ["Premium Leather", "Massage Seats", "Privacy Glass", "Mini Bar"] },
-  { id: 3, name: "Lincoln Nautilus 2023+ or similar", image: "/images/lincoln-nautilus.webp", passengers: 3, luggage: 4, category: "Midsize SUV", desc: "The perfect balance of comfort and practicality with extra luggage room.", features: ["Extra Luggage Room", "Leather Interior", "Climate Control", "WiFi"] },
-  { id: 4, name: "Chevrolet Suburban 2023+ or similar", image: "/images/chevy-suburban.webp", passengers: 5, luggage: 5, category: "Luxury SUV", desc: "Maximum space without compromising luxury — ideal for larger groups.", features: ["Spacious Interior", "Group Friendly", "Premium Sound", "USB Charging"] },
-  { id: 5, name: "Lincoln Navigator 2026+ or similar", image: "/images/cadillac-escalade.webp", passengers: 6, luggage: 5, category: "Premium SUV", desc: "America's premier luxury SUV for families and groups.", features: ["Spacious Interior", "Premium Sound", "TV Screens", "USB Charging"] },
-  { id: 6, name: "Mercedes Sprinter 2023+ or similar", image: "/images/sprinter-shuttle-seats.webp", passengers: 13, luggage: 13, category: "Sprinter Shuttle", desc: "Comfortable group shuttle for airport runs and events.", features: ["Group Seating", "Spacious Interior", "WiFi", "USB Ports"] },
-  { id: 7, name: "Mercedes Sprinter 2023+ or similar", image: "/images/mercedes-sprinter.webp", passengers: 13, luggage: 13, category: "Sprinter Executive", desc: "Premium executive van with captain chairs and luxury amenities. Also the ultimate stretch limo experience for weddings and special occasions.", features: ["Captain Chairs", "Conference Setup", "Mood Lighting", "Mini Bar"] },
+  { id: 1, name: "Mercedes-Benz E-Class 2023+ or similar", image: "/images/mercedes-e-class.webp", alt: "Black Mercedes-Benz E-Class sedan", passengers: 3, luggage: 2, category: "Business Sedan", desc: "Elegant business sedan for airport transfers and corporate travel.", features: ["Leather Interior", "WiFi", "Climate Control", "Professional"] },
+  { id: 2, name: "BMW 7 Series / Mercedes S-Class 2023+ or similar", image: "/images/bmw-7-series.webp", alt: "Black BMW 7 Series sedan parked in an empty lot", passengers: 3, luggage: 2, category: "First Class Sedan", desc: "Our quietest, most refined sedans, chosen for VIP and executive clients.", features: ["Premium Leather", "Massage Seats", "Privacy Glass", "Mini Bar"] },
+  { id: 3, name: "Lincoln Nautilus 2023+ or similar", image: "/images/lincoln-nautilus.webp", alt: "Dark gray Lincoln Nautilus SUV", passengers: 3, luggage: 4, category: "Midsize SUV", desc: "A midsize luxury SUV with more room for bags than a sedan.", features: ["Extra Luggage Room", "Leather Interior", "Climate Control", "WiFi"] },
+  { id: 4, name: "Chevrolet Suburban 2023+ or similar", image: "/images/chevrolet-suburban.webp", alt: "Black Chevrolet Suburban SUV", passengers: 5, luggage: 5, category: "Luxury SUV", desc: "Roomy full-size SUV for five passengers and their luggage.", features: ["Spacious Interior", "Group Friendly", "Premium Sound", "USB Charging"] },
+  { id: 5, name: "Lincoln Navigator 2026+ or similar", image: "/images/lincoln-navigator.webp", alt: "Black Lincoln Navigator SUV", passengers: 6, luggage: 5, category: "Premium SUV", desc: "Full-size Lincoln that seats six, made for families and small groups.", features: ["Spacious Interior", "Premium Sound", "TV Screens", "USB Charging"] },
+  { id: 6, name: "Mercedes Sprinter 2023+ or similar", image: "/images/sprinter-shuttle-seats.webp", alt: "Rows of gray passenger seats inside a Mercedes-Benz Sprinter shuttle", passengers: 13, luggage: 13, category: "Sprinter Shuttle", desc: "Shuttle-style Sprinter for airport runs and event groups.", features: ["Group Seating", "Spacious Interior", "WiFi", "USB Ports"] },
+  { id: 7, name: "Mercedes Sprinter 2023+ or similar", image: "/images/mercedes-sprinter.webp", alt: "Front view of a black Mercedes-Benz Sprinter van", passengers: 13, luggage: 13, category: "Sprinter Executive", desc: "Executive Sprinter fitted with captain chairs and upscale touches, also booked as a limo-style ride for weddings and special occasions.", features: ["Captain Chairs", "Conference Setup", "Mood Lighting", "Mini Bar"] },
 ];
 
 const containerVariants = {
@@ -115,7 +115,7 @@ const FleetPage = () => {
                 <div className="h-48 bg-gradient-to-br from-gray-800 to-gray-900 overflow-hidden">
                   <motion.img
                     src={vehicle.image}
-                    alt={`${vehicle.name} — MSY airport car service and New Orleans black car service`}
+                    alt={vehicle.alt}
                     className="w-full h-full object-cover"
                     loading="lazy"
                     whileHover={{ scale: 1.1 }}
