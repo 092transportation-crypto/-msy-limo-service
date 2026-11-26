@@ -677,7 +677,7 @@ const BlogsPage = () => {
                     <div className="aspect-video overflow-hidden">
                       <img
                         src={post.image}
-                        alt={post.title}
+                        alt={post.imageAlt || post.title}
                         className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                         loading="lazy"
                       />
@@ -736,7 +736,7 @@ const BlogsPage = () => {
                   <div className="aspect-video overflow-hidden">
                     <img 
                       src={post.image} 
-                      alt={post.title}
+                      alt={post.imageAlt || post.title}
                       className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                     />
                   </div>
@@ -807,7 +807,7 @@ const BlogsPage = () => {
                 <div className="aspect-video overflow-hidden">
                   <img 
                     src={post.image} 
-                    alt={post.title}
+                    alt={post.imageAlt || post.title}
                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />

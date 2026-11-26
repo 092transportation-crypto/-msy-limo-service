@@ -107,7 +107,7 @@ const BlogPostPage = ({ guideSlug }) => {
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.6 }}
             src={post.image}
-            alt={post.title}
+            alt={post.imageAlt || post.title}
             className="w-full aspect-video object-cover rounded-2xl border border-amber-500/20"
           />
         </div>

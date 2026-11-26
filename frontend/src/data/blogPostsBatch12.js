@@ -715,4 +715,96 @@ export const BLOG_POSTS_BATCH12 = [
       },
     ],
   },
+  // ---------------------------------------------------------- POST 9
+  // 2026-11-26 live push (not scheduled): season-long holiday travel planner
+  // (Thanksgiving through New Year's). Distinct from the Thanksgiving-week and
+  // Christmas-week MSY posts and the NYE group post: this one plans the whole
+  // season as a set of trips, compares parking with car service, and focuses
+  // on safe rides home from parties and New Year's Eve.
+  {
+    slug: "new-orleans-holiday-travel-msy-airport-new-years-eve-tips",
+    title: "New Orleans Holiday Travel: MSY Airport + New Year's Eve Tips",
+    metaTitle: "New Orleans Holiday Travel: MSY + New Year's Eve Tips",
+    metaDescription:
+      "Plan New Orleans holiday travel from Thanksgiving to New Year's: when to leave for MSY, parking vs. car service, holiday party rides and a safe ride home on NYE.",
+    category: "Travel",
+    author: "MSY Limo Team",
+    date: "November 26, 2026",
+    readTime: "6 min read",
+    excerpt:
+      "From Thanksgiving to New Year's Day, the holiday season is really a string of trips: airport runs, office parties, family dinners and one very late night. Here's how to plan the whole stretch at once so every ride is handled before it matters.",
+    image: "/images/blog/scenario-airport-pickup-2.webp",
+    imageAlt: "A chauffeur in a dark suit and tie standing beside a black Chevrolet Suburban parked at a curb in front of a brick building",
+    content: `
+      <p>Most people plan holiday travel one trip at a time. The flight gets booked in October, the office party shows up on the calendar in early December, and the question of how to get home on New Year's Eve gets answered somewhere around 11:45 p.m. on the night itself. In New Orleans, that approach tends to fall apart in the same places every year: a full airport curb, a crowded downtown street after a party, a ride app showing no cars nearby. A better approach is to treat the five weeks from Thanksgiving to New Year's Day as a single season with a handful of predictable pressure points, and to plan the rides for all of them at once. This guide walks through that plan.</p>
+
+      <h2>Map the Season Before It Starts</h2>
+      <p>Sit down with a calendar and list every trip you already know about: flights out of Louis Armstrong New Orleans International Airport (MSY), relatives flying in, work events, family dinners, and whatever you're doing on December 31. Then mark the ones that fall on the season's busiest days. Nationally, those are reliably the same: the days just before Thanksgiving, the Sunday after it, the days leading up to Christmas, and the days on either side of New Year's. Any trip that lands on one of those dates deserves a reservation made now, not a plan to sort it out later. Trips on ordinary weekdays in early December can usually stay flexible.</p>
+
+      <h2>When to Leave for the Airport in Holiday Season</h2>
+      <p>There's no single right answer, but there is a right order of operations. Start with your airline: check its app or website for holiday guidance, bag-drop cutoffs and any schedule changes, because those rules are the ones that can cost you the flight. TSA also recommends arriving early during the holidays, when lines build with infrequent flyers and travelers carrying gifts and extra bags. Then work backward and add time for each thing that slows a holiday trip down: checking a bag, traveling with children or older relatives, returning a rental car, or starting from the Northshore. If the result feels early, that's usually a sign it's about right for a peak day.</p>
+      <p>When you book a ride with us, share your flight time and whether you're checking bags, and we'll suggest a pickup time built around the season rather than an ordinary weekday. For more detail on specific weeks, see our <a href="/blog/msy-thanksgiving-week-airport-travel-guide">Thanksgiving week at MSY guide</a> and our <a href="/blog/msy-holiday-travel-christmas-week-airport-rides">Christmas-week airport rides guide</a>.</p>
+
+      <h2>Parking at the Airport vs. Booking a Car Service</h2>
+      <p>For a quick overnight business trip, driving yourself and parking can make sense. Holiday trips are usually different, and a few questions help settle it:</p>
+      <ul>
+        <li><strong>How long will the car sit?</strong> Holiday trips tend to run longer than a typical getaway, and parking charges build every day the car is gone.</li>
+        <li><strong>Will there be a space?</strong> Airport garages and lots can fill on peak travel days, which turns a planned arrival time into a search for parking.</li>
+        <li><strong>What does the trip home look like?</strong> Coming back late after a long travel day, you still have to find the car, load the bags and drive, possibly in rain or after a delayed flight.</li>
+        <li><strong>Who else is riding?</strong> A family with luggage and gifts may not fit comfortably in one personal car anyway.</li>
+      </ul>
+      <p>A booked car takes those variables away. Your chauffeur meets you at home, and on the way back your pickup follows your flight's real arrival time, with 45 minutes of complimentary waiting time on domestic arrivals and 60 minutes on international arrivals. Our <a href="/park-and-fly-vs-car-service-new-orleans-residents">park-and-fly vs. car service guide</a> compares the two options in more depth for residents who travel often.</p>
+
+      <h2>Getting To and From Holiday Parties</h2>
+      <p>December in New Orleans fills up with office parties, neighborhood gatherings, family dinners and long restaurant evenings. The pattern behind each one is similar: the arrival is easy to plan, and the departure is not. Parties run late, parking downtown is limited, and holiday drinks are part of most celebrations. Decide how you're getting home before you leave the house, not after the last toast.</p>
+      <p>A few approaches work well. For a single event, book a drop-off and a set pickup time, and give yourself a buffer in case the evening runs long. For a night with more than one stop, an <a href="/services/hourly-charter">hourly charter</a> keeps the same vehicle and chauffeur with you for a set window. If you're organizing transportation for a company event, our <a href="/blog/corporate-holiday-party-transportation-new-orleans">corporate holiday party transportation guide</a> covers scheduling rides for a team.</p>
+
+      <h2>New Year's Eve: Plan the Ride Home First</h2>
+      <p>New Year's Eve is the night when the ride home matters most and is hardest to find on short notice. Demand for rides is heavy, streets near the busiest celebrations can be crowded or closed, and everyone wants to leave at roughly the same moment. The single most important rule is simple: don't drink and drive, and don't ride with anyone who has been drinking. Build the night around that rule rather than leaving it to a decision at 1 a.m.</p>
+      <p>In practice, that means a few things:</p>
+      <ul>
+        <li><strong>Book early.</strong> New Year's Eve is one of the busiest nights of the year for chauffeured transportation, so reserve as soon as your plans are firm.</li>
+        <li><strong>Book the return, not just the drop-off.</strong> The trip there is easy to improvise; the trip home after midnight is not.</li>
+        <li><strong>Agree on a pickup spot in advance.</strong> Choose a place a short walk from the crowd that's easy to describe, and share it with everyone in your party.</li>
+        <li><strong>Keep your phone charged.</strong> It's how your chauffeur and our dispatch reach you when plans shift.</li>
+        <li><strong>Leave room for change.</strong> If your evening moves around, an hourly booking can be easier than separate one-way trips.</li>
+      </ul>
+      <p>Celebrating with a larger group? Our <a href="/blog/new-years-eve-group-transportation-new-orleans">New Year's Eve group transportation guide</a> covers keeping a party together, and our <a href="/blog/new-years-eve-bourbon-street-car-service">Bourbon Street New Year's Eve guide</a> focuses on nights in the French Quarter. You'll find more on event bookings on our <a href="/services/special-events">special events</a> page.</p>
+
+      <h2>Don't Forget the Flight Home After the Holidays</h2>
+      <p>Many visitors who spend New Year's in New Orleans fly out within a day or two, when the airport is busy again with return travel. Book that departure ride at the same time as your New Year's Eve plans, so a late night doesn't turn into a rushed morning. If a connecting flight back into MSY gets delayed by winter weather elsewhere, our <a href="/blog/how-flight-tracking-works-for-msy-airport-pickups">flight tracking explainer</a> shows how your pickup adjusts.</p>
+
+      <h2>Book Your Holiday Rides in One Go</h2>
+      <p>The easiest holiday season is the one where every ride is arranged before December gets busy. Sedan and SUV reservations can be cancelled free of charge up to 3 hours before pickup, and Sprinter van and special-event bookings up to 12 hours before, so booking early doesn't lock you in if plans change. <a href="/booking">Book your ride online</a> or call <a href="tel:+18776091919">(877) 609-1919</a>; our dispatch is available 24/7, including on New Year's Eve.</p>
+    `,
+    relatedLinks: [
+      { label: "MSY Airport Transportation", to: "/services/airport-transportation" },
+      { label: "Park and Fly vs. Car Service", to: "/park-and-fly-vs-car-service-new-orleans-residents" },
+      { label: "New Year's Eve Group Transportation", to: "/blog/new-years-eve-group-transportation-new-orleans" },
+      { label: "Special Events Transportation", to: "/services/special-events" },
+      { label: "Book Your Ride", to: "/booking" },
+    ],
+    faqs: [
+      {
+        q: "When should I leave for MSY during the holidays?",
+        a: "Start with your airline's holiday guidance and bag-drop cutoffs, then add time for checked bags, children or older travelers, and holiday traffic. Share your flight time when you book and we'll suggest a pickup time.",
+      },
+      {
+        q: "What are the busiest travel days of the holiday season?",
+        a: "The days just before Thanksgiving, the Sunday after Thanksgiving, the days leading up to Christmas and the days around New Year's. Book rides on those dates early.",
+      },
+      {
+        q: "Is a car service better than parking at the airport for a holiday trip?",
+        a: "For longer holiday trips it often is: there's no parking charge building up, no search for a space on a peak day, and your pickup on the way back follows your flight's real arrival time.",
+      },
+      {
+        q: "How do I make sure I get home safely on New Year's Eve?",
+        a: "Never drink and drive. Book your ride home in advance, agree on a pickup spot a short walk from the crowd, and keep your phone charged so your chauffeur can reach you.",
+      },
+      {
+        q: "What is the cancellation policy for holiday bookings?",
+        a: "Sedan and SUV reservations can be cancelled free of charge up to 3 hours before pickup, and Sprinter van and special-event bookings up to 12 hours before.",
+      },
+    ],
+  },
 ];
