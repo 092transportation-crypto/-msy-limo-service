@@ -75,6 +75,7 @@ add("/booking", { priority: "0.9" });
 add("/faq", { priority: "0.7" });
 add("/service-areas", { priority: "0.8" });
 add("/blog", { priority: "0.8" });
+add("/privacy-policy", { changefreq: "yearly", priority: "0.3" });
 add("/services/airport-transportation", { priority: "0.9" });
 add("/services/corporate-transportation", { priority: "0.8" });
 add("/services/wedding-limo", { priority: "0.8" });

@@ -14,6 +14,7 @@ const STATIC = {
   "/blog": "Blog",
   "/booking": "Book a Ride",
   "/service-areas": "Service Areas",
+  "/privacy-policy": "Privacy Policy",
 };
 const SERVICE_LABELS = {
   "/services/airport-transportation": "Airport Transportation",
