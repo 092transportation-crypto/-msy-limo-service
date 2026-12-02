@@ -715,4 +715,191 @@ export const BLOG_POSTS_BATCH12 = [
       },
     ],
   },
+  // ---------------------------------------------------------- POST 9
+  // 2026-12-01 December round: two live posts on topics no other post,
+  // guide or landing page covers (checked against every batch file incl.
+  // scheduled batch 13, guides.js, landing pages and the unmerged
+  // holiday-blog branch). Event facts verified 2026-12-01 against the
+  // Windsor Court's Le Salon page / its 2026 themed-tea announcement and
+  // New Orleans & Company's Jingle on the Boulevard release.
+  {
+    slug: "windsor-court-holiday-tea-new-orleans-ride-guide",
+    title: "Holiday Tea at the Windsor Court: Planning a December Afternoon Downtown",
+    metaTitle: "Windsor Court Holiday Tea Rides | MSY Limo Service",
+    metaDescription:
+      "Booked Holiday Tea at the Windsor Court in New Orleans? How to time the ride to Gravier Street, pick a vehicle for your group and add December stops nearby.",
+    category: "Lifestyle",
+    author: "MSY Limo Team",
+    date: "December 1, 2026",
+    readTime: "7 min read",
+    excerpt:
+      "Afternoon tea at the Windsor Court is one of downtown New Orleans' quieter December traditions. Here's how to plan the ride for a tea reservation — arriving on time for your seating, getting a group there together and turning the afternoon into a holiday outing.",
+    image: "/images/blog/scenario-doorman.webp",
+    content: `
+      <p>Not every December tradition in New Orleans involves a crowd. Afternoon tea at the Windsor Court, served in Le Salon at the hotel on Gravier Street in the Central Business District, is one of the calmer ways to mark the season: a long sit-down with tea, small sandwiches and sweets, usually with family or close friends. The hotel runs a series of themed teas through the year, and its 2026 calendar lists a Holiday Tea from November 27 through December 31. Because seatings are set times and the hotel asks guests to reserve, the tea itself is easy to plan. The part people leave to the last minute is getting there. This guide covers the ride.</p>
+
+      <h2>Check the Details With the Hotel First</h2>
+      <p>Seating times, menus and pricing are set by the Windsor Court and can change, so confirm them when you reserve through the hotel or its online booking. The Windsor Court states that reservations are required for afternoon tea, and December weekend seatings are popular, so reserve the table before you book the car. Once you have a confirmed seating time, the ride is simple to schedule around it.</p>
+
+      <h2>Why Timing Matters for a Tea Seating</h2>
+      <p>A tea reservation is closer to a theater ticket than a casual lunch: the seating starts at a set time and the table is planned around it. Arriving 15 minutes late eats into a short, unhurried experience. The Windsor Court sits at 300 Gravier Street, a short walk from Canal Street and the riverfront, which means December traffic around the CBD and the edge of the French Quarter is part of the trip. Holiday shoppers, convention traffic at the Morial Convention Center and events at the Caesars Superdome and Smoothie King Center can all slow downtown streets on the same afternoon. Plan to be dropped off 10 to 15 minutes before your seating so you have time to check coats and get settled.</p>
+      <p>If you're coming from Uptown, Metairie or the Northshore, your chauffeur will plan the route around the traffic of the day. Guests driving in from Mandeville or Covington cross the Causeway, so leave more time for the drive across the lake.</p>
+
+      <h2>Why Not Just Drive and Park?</h2>
+      <p>Downtown New Orleans is not an easy place to park on a December afternoon. Garages fill on busy days, street parking is limited, and the walk from a garage in a dress coat and good shoes is not how most people want to start an afternoon tea. A chauffeured car drops you at the hotel entrance and is waiting when the tea ends, so nobody has to leave early to feed a meter or retrieve the car. It also means everyone in the group can enjoy a glass of something festive without thinking about the drive home.</p>
+
+      <h2>Choosing a Vehicle for Your Tea Party</h2>
+      <p>Afternoon tea is often a family occasion — a mother and daughters, grandparents with grandchildren, a group of friends or a small office team. Match the vehicle to the group:</p>
+      <ul>
+        <li><strong>Two or three guests:</strong> a Mercedes-Benz E-Class, BMW 7 Series or Mercedes S-Class sedan seats up to 3 passengers.</li>
+        <li><strong>A family of up to five:</strong> a Chevrolet Suburban seats up to 5.</li>
+        <li><strong>Up to six:</strong> a Lincoln Navigator seats up to 6.</li>
+        <li><strong>A larger group:</strong> a Mercedes Sprinter seats up to 13, so a whole family or a team can arrive together.</li>
+      </ul>
+      <p>If you're bringing small children, tell us when you book and we'll install the car seats you request before pickup. If anyone in the group needs extra help getting in and out of the vehicle, mention that too so your chauffeur can plan for it.</p>
+
+      <h2>Turning Tea Into a December Afternoon Out</h2>
+      <p>Tea in the middle of the day leaves room for more. An <a href="/services/hourly-charter">hourly charter</a> keeps a vehicle and chauffeur with your group for a set window, so you can build an afternoon around the reservation instead of booking separate rides:</p>
+      <ul>
+        <li><strong>A holiday lobby stop.</strong> Several downtown hotels decorate their lobbies for the season. Our guide to <a href="/blog/roosevelt-new-orleans-holiday-lobby-evening-guide">seeing the Roosevelt New Orleans holiday lobby</a> covers one of the best known, a short drive away in the CBD.</li>
+        <li><strong>Holiday lights after dark.</strong> In December the sun sets early, so a late seating can roll into an evening of lights. See our <a href="/blog/miracle-on-fulton-street-holiday-lights-new-orleans-ride-guide">Miracle on Fulton Street guide</a> for the Warehouse District, just a few blocks away.</li>
+        <li><strong>Shopping on the way home.</strong> Magazine Street boutiques or a stop for gifts on Royal Street fit naturally before or after tea.</li>
+      </ul>
+      <p>If you'd rather keep it simple, a drop-off before the seating and a reserved pickup at an agreed time works well too. Our <a href="/warehouse-district-cbd-limo-service">Warehouse District and CBD car service</a> page covers rides around this part of downtown.</p>
+
+      <h2>Visiting for the Holidays? Fly In, Then Tea</h2>
+      <p>Some visitors plan Holiday Tea as part of a December trip to New Orleans, often with relatives coming in from out of town. If your group is landing at Louis Armstrong New Orleans International Airport (MSY), the drive into downtown is about 14 miles and usually 20 to 30 minutes, longer at rush hour. Airport pickups are flight-tracked, with 45 minutes of complimentary waiting time on domestic arrivals and 60 minutes on international arrivals, counted from when your flight actually lands. Leave a comfortable gap between your landing time and your tea seating rather than booking them back to back. Our <a href="/msy-to-new-orleans-downtown">MSY to downtown New Orleans</a> page has more on that route.</p>
+
+      <h2>A Simple Tea-Day Checklist</h2>
+      <ul>
+        <li>Reserve the tea seating with the hotel first, then book the car.</li>
+        <li>Plan a drop-off 10 to 15 minutes before your seating time.</li>
+        <li>Tell us the headcount, any car seats and any mobility needs.</li>
+        <li>Decide whether you want a simple round trip or an hourly charter for more stops.</li>
+        <li>Agree on a pickup time, and keep our number handy in case the afternoon runs long.</li>
+      </ul>
+
+      <h2>Booking Your Ride</h2>
+      <p>December afternoons downtown get busy, so reserve once your tea seating is confirmed. Sedans and SUVs can be cancelled free of charge up to 3 hours before pickup; Sprinter vans and special-event bookings can be cancelled free of charge up to 12 hours before pickup. <a href="/booking">Request a quote online</a> or call <a href="tel:+18776091919">(877) 609-1919</a> — our dispatch is available 24/7.</p>
+    `,
+    relatedLinks: [
+      { label: "Warehouse District & CBD Car Service", to: "/warehouse-district-cbd-limo-service" },
+      { label: "Roosevelt Holiday Lobby Evening", to: "/blog/roosevelt-new-orleans-holiday-lobby-evening-guide" },
+      { label: "Miracle on Fulton Street Lights", to: "/blog/miracle-on-fulton-street-holiday-lights-new-orleans-ride-guide" },
+      { label: "Hourly Charter Service", to: "/services/hourly-charter" },
+      { label: "Book Your Ride", to: "/booking" },
+    ],
+    faqs: [
+      {
+        q: "When is Holiday Tea at the Windsor Court in 2026?",
+        a: "The Windsor Court's 2026 themed-tea calendar lists Holiday Tea from November 27 through December 31, served in Le Salon. Seating times and pricing are set by the hotel, so confirm them when you reserve.",
+      },
+      {
+        q: "Do I need a reservation for afternoon tea at the Windsor Court?",
+        a: "Yes. The hotel states that reservations are required for afternoon tea. Reserve your seating first, then book your car around the confirmed time.",
+      },
+      {
+        q: "How early should our car drop us off for tea?",
+        a: "Plan to arrive 10 to 15 minutes before your seating. December traffic around the CBD can be heavy, so your chauffeur will leave enough time for the route on the day.",
+      },
+      {
+        q: "What vehicle should we book for a family tea outing?",
+        a: "Sedans seat up to 3, a Chevrolet Suburban up to 5, a Lincoln Navigator up to 6 and a Mercedes Sprinter up to 13. Tell us if you need car seats and we'll install them before pickup.",
+      },
+      {
+        q: "Can we add other holiday stops after tea?",
+        a: "Yes. An hourly charter keeps the vehicle and chauffeur with your group, so you can add a decorated hotel lobby, holiday lights in the Warehouse District or some shopping before heading home.",
+      },
+    ],
+  },
+  // ---------------------------------------------------------- POST 10
+  {
+    slug: "jingle-on-the-boulevard-parade-new-orleans-east-ride-guide",
+    title: "Jingle on the Boulevard: Getting to New Orleans East's Holiday Parade",
+    metaTitle: "Jingle on the Boulevard Parade Rides | MSY Limo Service",
+    metaDescription:
+      "Heading to Jingle on the Boulevard in New Orleans East on December 19, 2026? The route, where to be dropped off and how to plan family rides to the parade.",
+    category: "Events",
+    author: "MSY Limo Team",
+    date: "December 1, 2026",
+    readTime: "7 min read",
+    excerpt:
+      "New Orleans East has its own holiday parade, and it rolls on a Saturday afternoon in December. Here's what we know about the 2026 Jingle on the Boulevard route, and how to plan drop-offs and pickups so the family enjoys the parade instead of hunting for parking.",
+    image: "/images/blog/fleet-sprinter-1.webp",
+    content: `
+      <p>Most December parade talk in New Orleans focuses on downtown, but New Orleans East has a holiday parade of its own. Jingle on the Boulevard returns for its 8th annual run in 2026, with floats, music and a family crowd lining the boulevards of the East on a Saturday afternoon. For families who live nearby it's a neighborhood tradition. For relatives visiting for the holidays, or friends coming from Uptown, Metairie or the Northshore, it's a drive across the city to a part of town they may not know well. This guide covers the route and how to plan the ride.</p>
+
+      <h2>The 2026 Date and Route</h2>
+      <p>According to the organizers' announcement released through New Orleans &amp; Company, the 2026 parade is scheduled for <strong>Saturday, December 19, 2026, at 12:00 noon</strong> in New Orleans East. It is presented by Versatile Entertainment, Inc. The published route:</p>
+      <ul>
+        <li><strong>Lineup:</strong> Crowder Boulevard and Morrison Road.</li>
+        <li><strong>Route:</strong> Crowder Boulevard to Hayne Boulevard, Hayne Boulevard to Read Boulevard, then Read Boulevard to Lake Forest Boulevard.</li>
+        <li><strong>Disband:</strong> the Lake Forest Plaza site.</li>
+      </ul>
+      <p>Parade details can change, especially with weather, so check the organizers' site, jingleontheboulevard.com, and the City of New Orleans' NOLA Ready event listings in the days before. Your chauffeur will check the latest closures before your pickup.</p>
+
+      <h2>Why a Booked Ride Helps on Parade Day</h2>
+      <p>Streets along a parade route close to traffic before the floats roll, and the blocks around the route fill with parked cars early. Families with small children, strollers, folding chairs and a cooler have a lot to carry from wherever they manage to park. A drop-off removes that problem: your chauffeur brings you as close to your chosen spot as the closures allow, and you walk the last stretch with everything in hand. When the parade ends and the crowd heads for their cars at once, a reserved pickup at an agreed meeting point saves the slow crawl out of a full lot.</p>
+
+      <h2>Choosing a Drop-off and Pickup Point</h2>
+      <p>The best plan is to pick your viewing spot first, then a drop-off and pickup point a few blocks away from the route on the same side of the boulevard. Crossing an active parade route with children and chairs is hard, and so is a pickup on a street that's closed. A few practical tips:</p>
+      <ul>
+        <li><strong>Get dropped off early.</strong> Arrive well before noon so you're in place before the route closes and the best curb space fills.</li>
+        <li><strong>Avoid the disband area for pickups.</strong> The end of the route near Lake Forest Plaza draws floats, bands and crowds as the parade wraps up. A meeting point a few blocks away is easier to reach.</li>
+        <li><strong>Agree on a time and a backup spot.</strong> Phone signal can get patchy in a dense crowd, so settle the plan with everyone in your group in advance.</li>
+      </ul>
+      <p>Our chauffeurs know Read Boulevard, Lake Forest and the Bullard Avenue subdivisions well. See our <a href="/new-orleans-east-limo-service">New Orleans East car service</a> page for more on the neighborhood.</p>
+
+      <h2>Choosing a Vehicle for a Parade Group</h2>
+      <p>Parade groups tend to be families, often several households together. Match the vehicle to the headcount and the gear:</p>
+      <ul>
+        <li><strong>Up to 3 guests:</strong> a Mercedes-Benz E-Class, BMW 7 Series or Mercedes S-Class sedan.</li>
+        <li><strong>A family of up to 5:</strong> a Chevrolet Suburban, with room for chairs and a stroller.</li>
+        <li><strong>Up to 6 guests:</strong> a Lincoln Navigator.</li>
+        <li><strong>Grandparents, cousins and kids together:</strong> a Mercedes Sprinter seats up to 13 and keeps the whole family in one vehicle. Our <a href="/sprinter-van-rental-with-driver-new-orleans">Sprinter van rental page</a> has more on group trips.</li>
+      </ul>
+      <p>Tell us when you book if you need car seats, how many chairs and coolers you're bringing, and whether anyone needs extra help getting in and out. We'll make sure the vehicle fits the group and the gear.</p>
+
+      <h2>Coming From Across the Metro</h2>
+      <p>New Orleans East is the largest section of the city, so the drive matters. From the CBD or the French Quarter, the trip runs east on I-10; from Uptown or Metairie it's longer, and families coming from the Northshore may cross Lake Pontchartrain on the I-10 Twin Span or the Causeway. Saturday afternoon traffic in December, with holiday shopping across the city, can add time. Your chauffeur will plan the route on the day and build in time to reach the drop-off before closures begin.</p>
+
+      <h2>Relatives Flying In for the Holidays</h2>
+      <p>The parade falls the weekend before Christmas, when plenty of families are picking up relatives at Louis Armstrong New Orleans International Airport (MSY). The airport is in Kenner, roughly 22 miles from New Orleans East and usually 30 to 40 minutes away, longer in holiday traffic. If family members land that morning, a flight-tracked pickup can bring them straight to the parade or home first to drop their bags. Complimentary waiting time is 45 minutes on domestic arrivals and 60 minutes on international arrivals, counted from your flight's actual landing. Our <a href="/blog/msy-holiday-travel-christmas-week-airport-rides">Christmas-week MSY travel guide</a> covers airport timing during the holiday rush.</p>
+
+      <h2>Make a Day of It</h2>
+      <p>With a noon start, the parade leaves the rest of the day open. Some families book an hourly charter to go from the parade to a family lunch and then on to an evening of holiday lights. Our <a href="/blog/new-orleans-in-december-visitor-holiday-guide">December in New Orleans guide</a> lists other holiday traditions around the city.</p>
+
+      <h2>Booking Your Parade-Day Ride</h2>
+      <p>December Saturdays are busy, and the weekend before Christmas is one of the busiest of the season, so reserve as soon as your plans are set. Sedans and SUVs can be cancelled free of charge up to 3 hours before pickup; Sprinter vans and special-event bookings can be cancelled free of charge up to 12 hours before pickup. See our <a href="/services/special-events">special events service</a>, <a href="/booking">request a quote online</a>, or call <a href="tel:+18776091919">(877) 609-1919</a> — our dispatch is available 24/7.</p>
+    `,
+    relatedLinks: [
+      { label: "New Orleans East Car Service", to: "/new-orleans-east-limo-service" },
+      { label: "Sprinter Van Rental With Driver", to: "/sprinter-van-rental-with-driver-new-orleans" },
+      { label: "New Orleans in December", to: "/blog/new-orleans-in-december-visitor-holiday-guide" },
+      { label: "Special Events Transportation", to: "/services/special-events" },
+      { label: "Book Your Ride", to: "/booking" },
+    ],
+    faqs: [
+      {
+        q: "When is Jingle on the Boulevard in 2026?",
+        a: "The organizers have announced Saturday, December 19, 2026, at 12:00 noon in New Orleans East. Check jingleontheboulevard.com for any updates before you go.",
+      },
+      {
+        q: "What is the Jingle on the Boulevard parade route?",
+        a: "The published route lines up at Crowder Boulevard and Morrison Road, runs Crowder Boulevard to Hayne Boulevard, Hayne to Read Boulevard, then Read to Lake Forest Boulevard, and disbands at the Lake Forest Plaza site.",
+      },
+      {
+        q: "Where should our car drop us off for the parade?",
+        a: "Pick your viewing spot first, then a drop-off point a few blocks off the route on the same side of the boulevard. Arrive well before noon, before streets along the route close.",
+      },
+      {
+        q: "Which vehicle works best for a family parade group?",
+        a: "A Chevrolet Suburban seats up to 5 and a Lincoln Navigator up to 6. For several households together, a Mercedes Sprinter seats up to 13 with room for chairs and a stroller.",
+      },
+      {
+        q: "Can you pick up relatives at MSY and bring them to the parade?",
+        a: "Yes. Airport pickups are flight-tracked, with 45 minutes of complimentary waiting time on domestic arrivals and 60 minutes on international. The ride can go straight to the parade or home first.",
+      },
+    ],
+  },
 ];
