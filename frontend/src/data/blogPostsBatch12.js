@@ -780,7 +780,7 @@ export const BLOG_POSTS_BATCH12 = [
       </ul>
 
       <h2>Booking Your Ride</h2>
-      <p>December afternoons downtown get busy, so reserve once your tea seating is confirmed. Sedans and SUVs can be cancelled free of charge up to 3 hours before pickup; Sprinter vans and special-event bookings can be cancelled free of charge up to 12 hours before pickup. <a href="/booking">Request a quote online</a> or call <a href="tel:+18776091919">(877) 609-1919</a> — our dispatch is available 24/7.</p>
+      <p>December afternoons downtown get busy, so reserve once your tea seating is confirmed. Cancellation terms are listed in our <a href="/faq">FAQ</a>. <a href="/booking">Request a quote online</a> or call <a href="tel:+18776091919">(877) 609-1919</a> — our dispatch is available 24/7.</p>
     `,
     relatedLinks: [
       { label: "Warehouse District & CBD Car Service", to: "/warehouse-district-cbd-limo-service" },
@@ -870,7 +870,7 @@ export const BLOG_POSTS_BATCH12 = [
       <p>With a noon start, the parade leaves the rest of the day open. Some families book an hourly charter to go from the parade to a family lunch and then on to an evening of holiday lights. Our <a href="/blog/new-orleans-in-december-visitor-holiday-guide">December in New Orleans guide</a> lists other holiday traditions around the city.</p>
 
       <h2>Booking Your Parade-Day Ride</h2>
-      <p>December Saturdays are busy, and the weekend before Christmas is one of the busiest of the season, so reserve as soon as your plans are set. Sedans and SUVs can be cancelled free of charge up to 3 hours before pickup; Sprinter vans and special-event bookings can be cancelled free of charge up to 12 hours before pickup. See our <a href="/services/special-events">special events service</a>, <a href="/booking">request a quote online</a>, or call <a href="tel:+18776091919">(877) 609-1919</a> — our dispatch is available 24/7.</p>
+      <p>December Saturdays are busy, and the weekend before Christmas is one of the busiest of the season, so reserve as soon as your plans are set. Cancellation terms are listed in our <a href="/faq">FAQ</a>. See our <a href="/services/special-events">special events service</a>, <a href="/booking">request a quote online</a>, or call <a href="tel:+18776091919">(877) 609-1919</a> — our dispatch is available 24/7.</p>
     `,
     relatedLinks: [
       { label: "New Orleans East Car Service", to: "/new-orleans-east-limo-service" },
