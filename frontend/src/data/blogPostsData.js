@@ -12,6 +12,8 @@ import { BLOG_POSTS_BATCH9 } from "@/data/blogPostsBatch9";
 import { BLOG_POSTS_BATCH10 } from "@/data/blogPostsBatch10";
 import { BLOG_POSTS_BATCH12 } from "@/data/blogPostsBatch12";
 import { BLOG_POSTS_BATCH13 } from "@/data/blogPostsBatch13";
+// Posts published from HQ (generated at build time by scripts/fetchHqBlogPosts.js).
+import { BLOG_POSTS_HQ } from "@/data/blogPostsHq";
 
 // Every post, including ones scheduled for a future date (`scheduled: true`).
 // Not exported under this name: consumers read BLOG_POSTS (live only) below.
@@ -2024,6 +2026,8 @@ seoBlogPosts.push({
     { q: "What should we ask any wedding transportation company before booking?", a: "Whether they're a licensed and insured commercial carrier (not just a private driver), whether chauffeurs are background-checked and trained, whether the rate is a flat written quote, and whether they have specific experience with your venue's neighborhood — French Quarter, Garden District, Northshore or River Road each have different logistics." },
   ],
 });
+
+seoBlogPosts.push(...BLOG_POSTS_HQ);
 
 // Every page carries five FAQs (visible block + FAQPage schema).
 seoBlogPosts.forEach((p) => {

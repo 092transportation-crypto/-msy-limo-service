@@ -53,8 +53,8 @@ function previousLastmods() {
 }
 const PREVIOUS = previousLastmods();
 
-function url(loc, { changefreq = "monthly", priority = "0.8" } = {}) {
-  return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${PREVIOUS.get(loc) || TODAY}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>\n`;
+function url(loc, { changefreq = "monthly", priority = "0.8", lastmod } = {}) {
+  return `  <url>\n    <loc>${loc}</loc>\n    <lastmod>${lastmod || PREVIOUS.get(loc) || TODAY}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>\n`;
 }
 
 const entries = [];
@@ -149,6 +149,10 @@ function loadLiveBlogSlugs() {
   try {
     const { BLOG_POSTS } = require(path.join(DATA_DIR, "blogPostsData.js"));
     if (!Array.isArray(BLOG_POSTS) || !BLOG_POSTS.length) throw new Error("BLOG_POSTS is empty");
+    // Posts published from HQ (scripts/fetchHqBlogPosts.js): lastmod = publish date.
+    const { BLOG_POSTS_HQ } = require(path.join(DATA_DIR, "blogPostsHq.js"));
+    const { toIsoDate } = require(path.join(SRC, "lib", "publishSchedule.js"));
+    for (const p of BLOG_POSTS_HQ) if (toIsoDate(p.date)) hqLastmod.set(p.slug, toIsoDate(p.date));
     return BLOG_POSTS.map((p) => p.slug);
   } finally {
     Module._extensions[".js"] = origJs;
@@ -156,6 +160,7 @@ function loadLiveBlogSlugs() {
   }
 }
 
+const hqLastmod = new Map();
 const liveBlogSlugs = loadLiveBlogSlugs();
 const liveBlogSet = new Set(liveBlogSlugs);
 const orderedBlogSlugs = [];
@@ -164,7 +169,8 @@ for (const file of blogFiles) {
   for (const slug of slugsFromFile(file)) if (liveBlogSet.has(slug)) orderedBlogSlugs.push(slug);
 }
 for (const slug of liveBlogSlugs) orderedBlogSlugs.push(slug); // any the regex missed (add() dedupes)
-for (const slug of orderedBlogSlugs) add(`/blog/${slug}`, { changefreq: "monthly", priority: "0.7" });
+for (const slug of orderedBlogSlugs)
+  add(`/blog/${slug}`, { changefreq: "monthly", priority: "0.7", lastmod: hqLastmod.get(slug) });
 
 const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${entries.join("")}</urlset>\n`;
 fs.writeFileSync(OUT, xml, "utf8");
