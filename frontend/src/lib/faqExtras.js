@@ -36,6 +36,9 @@ const hash = (s) => [...String(s || '')].reduce((h, c) => (h * 31 + c.charCodeAt
 // keys: [questionKey, answerKey] used by the page's FAQ objects.
 export const ensureFiveFaqs = (faqs, { slug = '', name = '', keys = ['q', 'a'] } = {}) => {
   const [qk, ak] = keys;
+  // Posts written by HQ's blog autopilot keep exactly the FAQs HQ wrote: the owner's rule is no
+  // cancellation or gratuity specifics in those posts, and the pool below states cancellation times.
+  if ((faqs || []).some((f) => f && f.hq)) return [...faqs];
   const out = [...(faqs || [])];
   const start = hash(slug) % POOL.length;
   for (let i = 0; i < POOL.length && out.length < 5; i++) {

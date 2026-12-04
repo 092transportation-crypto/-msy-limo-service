@@ -124,7 +124,8 @@ function mapPost(p) {
   if (relatedLinks.length) post.relatedLinks = relatedLinks;
   post.faqs = (Array.isArray(p.faqs) ? p.faqs : [])
     .filter((f) => f && text(f.q) && text(f.a))
-    .map((f) => ({ q: text(f.q), a: text(f.a) }));
+    // hq: true keeps ensureFiveFaqs from appending policy answers (cancellation times) to HQ posts.
+    .map((f) => ({ q: text(f.q), a: text(f.a), hq: true }));
   return post;
 }
 
